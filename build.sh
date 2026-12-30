@@ -25,8 +25,8 @@ cp LICENSE build/
 
 for paper in letter A4
 do
-  xxpaper make 1828-Papers -p ${paper} build/1828-Papers-${paper}-diecut.pdf
-  xxpaper make 1828-Papers -p ${paper} -c build/1828-Papers-${paper}-outline.pdf
+  xxpaper make assets 1828-Papers -p ${paper} build/1828-Papers-${paper}-diecut.pdf
+  xxpaper make assets 1828-Papers -p ${paper} -c build/1828-Papers-${paper}-outline.pdf
   pdfunite masthead-${paper}.pdf box-sides-${paper}.pdf build/1828-BoxCovers-${paper}.pdf
 done
 for suffix in Map-A3 Map-A4 Map-B2 Map-letter Map-tabloid Market-A3 Market-A4 Market-letter \

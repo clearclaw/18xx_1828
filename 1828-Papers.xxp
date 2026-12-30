@@ -4,6 +4,12 @@ meta:
   subject: 18xx art file for ${meta/title}
 
 company:
+  charter:
+    _:
+      token_1_text_fill: ${colour/xxp/L_RED}
+      token_1_text_typeface: ${DEFAULT/typeface_italic}
+      token_2_text_text: $100
+      token_3_text_text: $100
 
   small_hexagon_1s_clone:
     of: small_hexagon_shape
@@ -52,20 +58,17 @@ company:
     - small_hexagon_2t_clone
 
   index:
-
     B&M:
       _:
         long_name_text_text: |
-            Boston & Maine
+          Boston & Maine
         short_name_text_text: B&M
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: E27
         token_4_text_text: $100
         _major_fill: ${colour/wikipedia/ultramarine}
         name_stripe_box_suppress: True
         comment_text_text: |
-            "Banks & Money"
+          "Banks & Money"
         _related_fill: ${colour/wikipedia/han_blue}
         _share_pct_text_fill_x: ${colour/xxp/WHITE}
       charter:
@@ -82,15 +85,13 @@ company:
     B&O:
       _:
         long_name_text_text: |
-            Baltimore & Ohio
+          Baltimore & Ohio
         short_name_text_text: B&O
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: I19
         _major_fill: ${colour/wikipedia/banana_yellow}
         _minor_fill: ${colour/hollasch/blue}
         comment_text_text: |
-            "Backward & Obsolete"
+          "Backward & Obsolete"
         _related_fill: ${colour/hollasch/steel_blue}
         _share_pct_text_fill_x: ${colour/xxp/WHITE}
       token:
@@ -106,17 +107,15 @@ company:
     CPR:
       _:
         long_name_text_text: |
-            Canadian Pacific
-            Railroad
+          Canadian Pacific
+          Railroad
         short_name_text_text: CPR
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: A23
         token_4_text_text: $100
         _major_fill: ${colour/hollasch/brown_ochre}
         _minor_fill: ${colour/hollasch/brown_ochre}
         comment_text_text: |
-            "Can't Please"
+          "Can't Please"
         _related_fill: ${colour/hollasch/brick}
         _share_pct_text_fill_x: ${colour/xxp/WHITE}
       token:
@@ -125,16 +124,14 @@ company:
     C&O:
       _:
         long_name_text_text: |
-            Chesapeake & Ohio
-            Railroad
+          Chesapeake & Ohio
+          Railroad
         short_name_text_text: C&O
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: K15
         _major_fill: ${colour/hollasch/cerulean}
         name_stripe_box_suppress: True
         comment_text_text: |
-            "Chessie & the Orphan"
+          "Chessie & the Orphan"
         _related_fill: ${colour/hollasch/powder_blue}
       token:
         _:
@@ -147,13 +144,11 @@ company:
       _:
         long_name_text_text: Grand Trunk
         short_name_text_text: GT
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: D4
         _major_fill: ${colour/x11/yellow}
         _minor_fill: ${colour/x11/red}
         comment_text_text: |
-            "Gone Too"
+          "Gone Too"
         _related_fill: ${colour/x11/khaki}
       token:
         ELEMENTS: ${TEMPLATE_cross/.}
@@ -163,16 +158,14 @@ company:
     ERIE:
       _:
         long_name_text_text: |
-            Erie Railroad
+          Erie Railroad
         short_name_text_text: ERIE
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: E15
         _major_fill: ${colour/x11/yellow}
         _minor_fill: ${colour/x11/yellow}
         comment_text_text: |
-            "The scarlet woman
-            of Wall Street"
+          "The scarlet woman
+          of Wall Street"
         _related_fill: ${colour/x11/darkgoldenrod1}
       token:
         index: "$[index_of (10)]"
@@ -181,14 +174,12 @@ company:
       _:
         long_name_text_text: Illinois Central
         short_name_text_text: IC
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: J6
         token_4_text_text: $100
         _major_fill: ${colour/x11/gold}
         _minor_fill: ${colour/x11/limegreen}
         comment_text_text: |
-            The "Ill Cent"
+          The "Ill Cent"
         _related_fill: ${colour/x11/yellowgreen}
       token:
         index: "$[index_of (11)]"
@@ -197,15 +188,13 @@ company:
       _:
         long_name_text_text: Michigan Central
         short_name_text_text: MC
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: A7
         token_4_text_text: $100
         _major_fill: ${colour/xxp/BLACK}
         _minor_fill: ${colour/wikipedia/corn}
         name_stripe_box_suppress: True
         comment_text_text: |
-            "More Crap"
+          "More Crap"
         _related_fill: ${colour/x11/gray70}
         middle_box_fill: ${_/_minor_fill}
       token:
@@ -216,17 +205,15 @@ company:
     MP:
       _:
         long_name_text_text: |
-            Missouri Pacific
-            Railroad
+          Missouri Pacific
+          Railroad
         short_name_text_text: MP
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: I3
         token_4_text_text: $100
-        _major_fill: ${colour/xxp/M_RED}
+        _major_fill: ${colour/wikipedia/boston_university_red}
         _minor_fill: ${colour/xxp/WHITE}
         comment_text_text: |
-            "The Mop"
+          "The Mop"
         _related_fill: ${colour/hollasch/khaki_dark}
       token:
         ELEMENTS: ${TEMPLATE_bullseye/.}
@@ -240,16 +227,14 @@ company:
     NKP:
       _:
         long_name_text_text: |
-            New York, Chicago
-            & St. Louis Railroad
+          New York, Chicago
+          & St. Louis Railroad
         short_name_text_text: NKP
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: F10
         _major_fill: ${colour/hollasch/cornflower}
         _minor_fill: ${colour/hollasch/blue}
         comment_text_text: |
-            "Nickel Plate Road"
+          "Nickel Plate Road"
         _related_fill: ${colour/x11/thistle2}
         _share_pct_text_fill_x: ${colour/xxp/WHITE}
       token:
@@ -258,20 +243,18 @@ company:
     NW:
       _:
         long_name_text_text: |
-            Norfolk & Western
-            Railway
+          Norfolk & Western
+          Railway
         short_name_text_text: NW
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: K19
         token_4_text_text: $100
-        _major_fill: ${colour/xxp/M_RED}
-        _minor_fill: ${colour/xxp/M_RED}
-        _major_fill_2: ${colour/xxp/L_YELLOW}
-        _minor_fill_2: ${colour/xxp/L_YELLOW}
+        _major_fill: ${colour/wikipedia/boston_university_red}
+        _minor_fill: ${colour/wikipedia/boston_university_red}
+        _major_fill_2: ${colour/wikipedia/amber}
+        _minor_fill_2: ${colour/wikipedia/amber}
         _related_fill: ${colour/x11/lightcoral}
         comment_text_text: |
-            "Narrow & Wobbly"
+          "Narrow & Wobbly"
       token:
         ELEMENTS: ${TEMPLATE_stripey/.}
         EMBED_ELEMENTS: ${TEMPLATE_stripey_embed/.}
@@ -280,16 +263,14 @@ company:
     NYNH&H:
       _:
         long_name_text_text: |
-            New York, New Haven
-            & Hartford Railway
+          New York, New Haven
+          & Hartford Railway
         short_name_text_text: NYH
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: G23
         _major_fill: ${colour/x11/sandybrown}
         name_stripe_box_suppress: True
         comment_text_text: |
-            "Not Yet, No How & Hopeless"
+          "Not Yet, No How & Hopeless"
         _related_fill: ${colour/hollasch/tan}
       charter:
         ELEMENTS: ${TEMPLATE_CHARTER_track_hexes/.}
@@ -308,16 +289,14 @@ company:
     NYC:
       _:
         long_name_text_text: |
-            New York Central
-            Railroad
+          New York Central
+          Railroad
         short_name_text_text: NYC
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: E23
         _major_fill: ${colour/xxp/BLACK}
         _minor_fill: ${colour/xxp/BLACK}
         comment_text_text: |
-            "No You Can't"
+          "No You Can't"
         _related_fill: ${colour/x11/gray50}
         _share_pct_text_fill_x: ${colour/xxp/WHITE}
       token:
@@ -330,18 +309,16 @@ company:
     OS&H:
       _:
         long_name_text_text: |
-             Ontario, Simcoe
-             & Huron
+          Ontario, Simcoe
+          & Huron
         short_name_text_text: OS&H
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: A14
         token_4_text_text: $100
         _major_fill: ${colour/xxp/D_GREEN}
         _minor_fill: ${colour/xxp/H_GREEN}
         _related_fill: ${colour/hollasch/cinnabar_green}
         comment_text_text: |
-            "Oats, Straw, & Hay"
+          "Oats, Straw, & Hay"
       token:
         ELEMENTS: ${TEMPLATE_cross/.}
         EMBED_ELEMENTS: ${TEMPLATE_cross_embed/.}
@@ -350,17 +327,15 @@ company:
     PRR:
       _:
         long_name_text_text: |
-             Pennsylvania
-             Railroad
+          Pennsylvania
+          Railroad
         short_name_text_text: PRR
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: H16
         token_4_text_text: $100
         _major_fill: ${colour/hollasch/cadmium_red_light}
         name_stripe_box_suppress: True
         comment_text_text: |
-            "Poor Ragged Rascal"
+          "Poor Ragged Rascal"
         _related_fill: ${colour/hollasch/tomato}
         _share_pct_text_fill_x: ${colour/xxp/WHITE}
         short_name_text_fill: $[black_or_white (${colour/hollasch/cadmium_red_light})]
@@ -374,30 +349,28 @@ company:
     WAB:
       _:
         long_name_text_text: |
-             Wabash Railroad
+          Wabash Railroad
         short_name_text_text: WAB
-        token_1_text_text: Free
-        token_2_text_text: $100
-        token_3_text_text: $100
+        token_1_text_text: H6
         _major_fill: ${colour/hollasch/english_red}
         _minor_fill: ${colour/hollasch/cobalt}
         name_stripe_box_suppress: True
         comment_text_text: |
-            "Follow the Flag"
+          "Follow the Flag"
         _related_fill: ${colour/x11/plum}
         middle_box_fill: ${_/_minor_fill}
       token:
         ELEMENTS: ${TEMPLATE_boxes/.}
         EMBED_ELEMENTS: ${TEMPLATE_boxes_embed/.}
         short_name_text:
-          fill:  ${colour/xxp/L_YELLOW}
+          fill: ${colour/wikipedia/canary_yellow}
         index: $[index_of (10)]
 
     C&P:
       _:
         long_name_text_text: |
-            Cobourg & Peterborough
-            Railway
+          Cobourg & Peterborough
+          Railway
         short_name_text_text: C&P
         _major_fill: ${colour/xxp/WHITE}
         _minor_fill: ${colour/xxp/WHITE}
@@ -408,10 +381,10 @@ company:
         _:
           label_text_text: Treasury
           comment_text_text: |
-              Owning player may place or upgrade track
-              tiles on a route connected to Peterborough
-              (C15). Half-pays the revenue of a 2-train
-              route from that track tile.
+            Owning player may place or upgrade track
+            tiles on a route connected to Peterborough
+            (C15). Half-pays the revenue of a 2-train
+            route from that track tile.
         index: $[index_of (6)]
       share:
         index:
@@ -423,12 +396,11 @@ company:
 
 marker:
   index:
-
     block:
       token:
         _:
           name_stripe_box_suppress: True
-          outer_circle_fill:  ${colour/xxp/BLACK}
+          outer_circle_fill: ${colour/xxp/BLACK}
         ELEMENTS: ${TEMPLATE_solid/.}
         index: "$[index_of (8)]"
 
@@ -448,9 +420,9 @@ marker:
     merger:
       _:
         name_stripe_box_suppress: True
-        outer_circle_fill: ${colour/xxp/M_BLUE}
-        middle_circle_fill: ${colour/xxp/L_YELLOW}
-        inner_circle_fill: ${colour/xxp/M_RED}
+        outer_circle_fill: ${colour/wikipedia/bleu_de_france}
+        middle_circle_fill: ${colour/wikipedia/amber}
+        inner_circle_fill: ${colour/wikipedia/boston_university_red}
       token:
         ELEMENTS: ${TEMPLATE_bullseye/.}
         index: "$[index_of (1)]"
@@ -458,9 +430,9 @@ marker:
     round:
       _:
         name_stripe_box_suppress: True
-        outer_circle_fill: ${colour/xxp/M_BLUE}
+        outer_circle_fill: ${colour/wikipedia/bleu_de_france}
         middle_circle_fill: ${colour/xxp/WHITE}
-        inner_circle_fill: ${colour/xxp/M_RED}
+        inner_circle_fill: ${colour/wikipedia/boston_university_red}
       token:
         ELEMENTS: ${TEMPLATE_bullseye/.}
         index: "$[index_of (1)]"
@@ -470,64 +442,12 @@ private:
     closes_text_text: "Closes: In RED phase"
 
   index:
-
-    back_private:
-      _:
-        asset_interior_box_fill: ${colour/xxp/H_YELLOW}
-        close_bar_box_suppress: true
-        closes_text_suppress: true
-        power_text_suppress: true
-        money_bar_box_suppress: true
-        cost_text_suppress: true
-        revenue_text_suppress: true
-      long_name_text:
-        h_center: 1
-        v_center: 1
-        text: "1828"
-        size: 72
-        x: $[${asset_interior_box/x} / 2 - ${long_name_text/size} / 1.60]
-        y: $[${asset_interior_box/x} / 2 - ${long_name_text/size} / 3]
-
-    back_share:
-      _:
-        asset_interior_box_fill: ${colour/xxp/H_GREEN}
-        close_bar_box_suppress: true
-        closes_text_suppress: true
-        power_text_suppress: true
-        money_bar_box_suppress: true
-        cost_text_suppress: true
-        revenue_text_suppress: true
-      long_name_text:
-        h_center: 1
-        v_center: 1
-        text: "1828"
-        size: 72
-        x: $[${asset_interior_box/x} / 2 - ${long_name_text/size} / 1.60]
-        y: $[${asset_interior_box/x} / 2 - ${long_name_text/size} / 3]
-
-    back_train:
-      _:
-        asset_interior_box_fill: ${colour/xxp/H_BLUE}
-        close_bar_box_suppress: true
-        closes_text_suppress: true
-        power_text_suppress: true
-        money_bar_box_suppress: true
-        cost_text_suppress: true
-        revenue_text_suppress: true
-      long_name_text:
-        h_center: 1
-        v_center: 1
-        text: "1828"
-        size: 72
-        x: $[${asset_interior_box/x} / 2 - ${long_name_text/size} / 1.60]
-        y: $[${asset_interior_box/x} / 2 - ${long_name_text/size} / 3]
-
     SV:
       _:
         asset_interior_box_fill: ${colour/scale/yellow_0}
         long_name_text_text: |
-            Schuylkill Valley
-            Navigation
+          Schuylkill Valley
+          Navigation
         power_text_text: "Blocks: G19."
         cost_text_text: "Cost: $20"
         revenue_text_text: "Revenue: $5"
@@ -536,7 +456,7 @@ private:
       _:
         asset_interior_box_fill: ${colour/scale/yellow_0}
         long_name_text_text: |
-            Saint Clair Tunnel
+          Saint Clair Tunnel
         power_text_text: "Blocks: D10."
         cost_text_text: "Cost: $20"
         revenue_text_text: "Revenue: $5/$10"
@@ -545,13 +465,13 @@ private:
       _:
         asset_interior_box_fill: ${colour/scale/lime_0}
         long_name_text_text: |
-            Champlain & St Lawrence
-            Railway
+          Champlain & St Lawrence
+          Railway
         power_text_text: |
-            Blocks: Burlington (B24).
-            Owning corporation may place a free,
-            track tile at B24 at any time in
-            its operations.
+          Blocks: Burlington (B24).
+          Owning corporation may place a free,
+          track tile at B24 at any time in
+          its operations.
         cost_text_text: "Cost: $40"
         revenue_text_text: "Revenue: $10"
 
@@ -559,30 +479,29 @@ private:
       _:
         asset_interior_box_fill: ${colour/scale/azure_0}
         long_name_text_text: |
-            Delaware & Hudson
-            Railroad
+          Delaware & Hudson
+          Railroad
         power_text_text: |
-            Blocks: Scranton (F20).
-            Owning company may place a track tile
-            (or track tile upgrade) in Scranton (F20)
-            along with an (optional) station
-            marker for $120.
+          Blocks: Scranton (F20).
+          Owning company may place a track tile
+          (or track tile upgrade) in Scranton (F20)
+          along with an (optional) station
+          marker for $120.
         cost_text_text: "Cost: $80"
         revenue_text_text: "Revenue: $15"
-
 
     C&PYR:
       _:
         asset_interior_box_fill: ${colour/scale/azure_0}
         long_name_text_text: |
-            Cobourg & Peterborough
-            Railway
+          Cobourg & Peterborough
+          Railway
         power_text_text: |
-            Blocks: Peterborough (C15).
-            Owning player may place or upgrade track
-            tiles on a route connected to Peterborough
-            (C16). Half-pays the revenue of a 2-train
-            route from that track tile.
+          Blocks: Peterborough (C15).
+          Owning player may place or upgrade track
+          tiles on a route connected to Peterborough
+          (C16). Half-pays the revenue of a 2-train
+          route from that track tile.
         cost_text_text: "Cost: $80"
         revenue_text_text: "Revenue: $??/$15"
 
@@ -590,12 +509,12 @@ private:
       _:
         asset_interior_box_fill: ${colour/scale/magenta_0}
         long_name_text_text: |
-            Mohawk & Hudson
-            Railroad
+          Mohawk & Hudson
+          Railroad
         power_text_text: |
-            Blocks: D22.
-            Owning player may exchange for a share
-            of any company from bank or IPO.
+          Blocks: D22.
+          Owning player may exchange for a share
+          of any company from bank or IPO.
         cost_text_text: "Cost: $120"
         revenue_text_text: "Revenue: $20"
         closes_text_text: "Closes: In RED phase or when power used"
@@ -604,14 +523,14 @@ private:
       _:
         asset_interior_box_fill: ${colour/scale/magenta_0}
         long_name_text_text: |
-            Erie & Kalamazoo
-            Railroad
+          Erie & Kalamazoo
+          Railroad
         power_text_text: |
-            Blocks: Adrian & Ann Arbor (E7).
-            A yellow track tile is placed at E7 when
-            purchased by a company.  Owning company
-            may (once) place an additional yellow track
-            tile for $20 as part of its normal track-build.
+          Blocks: Adrian & Ann Arbor (E7).
+          A yellow track tile is placed at E7 when
+          purchased by a company.  Owning company
+          may (once) place an additional yellow track
+          tile for $20 as part of its normal track-build.
         cost_text_text: "Cost: $120"
         revenue_text_text: "Revenue: $20"
 
@@ -619,11 +538,11 @@ private:
       _:
         asset_interior_box_fill: ${colour/scale/red_0}
         long_name_text_text: |
-            Camden & Amboy
-            Railroad
+          Camden & Amboy
+          Railroad
         power_text_text: |
-            Blocks: Philadelphia & Trenton (H22).
-            Purchaser receives 10% of PRR.
+          Blocks: Philadelphia & Trenton (H22).
+          Purchaser receives 10% of PRR.
         cost_text_text: "Cost: $160"
         revenue_text_text: "Revenue: $25"
 
@@ -631,114 +550,113 @@ private:
       _:
         asset_interior_box_fill: ${colour/scale/green_1}
         long_name_text_text: |
-            Canadian Pacific
-            Railroad
+          Canadian Pacific
+          Railroad
         power_text_text: |
-            Purchaser receives
-            30% of CPR & sets par price.
-            May not be sold to a public company.
+          Purchaser receives
+          30% of CPR & sets par price.
+          May not be sold to a public company.
         cost_text_text: "Cost: $250"
         revenue_text_text: "Revenue: $40"
-        closes_text_text: "Closes: In RED phase or when purchases a train"
+        closes_text_text: "Closes: In RED phase or when acquires a train"
 
     GT:
       _:
         asset_interior_box_fill: ${colour/scale/green_1}
         long_name_text_text: |
-            Grand Trunk
+          Grand Trunk
         power_text_text: |
-            Purchaser receives
-            30% of GT & sets par price.
-            May not be sold to a public company.
+          Purchaser receives
+          30% of GT & sets par price.
+          May not be sold to a public company.
         cost_text_text: "Cost: $250"
         revenue_text_text: "Revenue: $40"
-        closes_text_text: "Closes: In RED phase or when purchases a train"
+        closes_text_text: "Closes: In RED phase or when acquires a train"
 
     IC:
       _:
         asset_interior_box_fill: ${colour/scale/green_1}
         long_name_text_text: |
-            Illinois Central
+          Illinois Central
         power_text_text: |
-            Purchaser receives
-            30% of IC & sets par price.
-            May not be sold to a public company.
+          Purchaser receives
+          30% of IC & sets par price.
+          May not be sold to a public company.
         cost_text_text: "Cost: $250"
         revenue_text_text: "Revenue: $40"
-        closes_text_text: "Closes: In RED phase or when purchases a train"
+        closes_text_text: "Closes: In RED phase or when acquires a train"
 
     MC:
       _:
         asset_interior_box_fill: ${colour/scale/green_1}
         long_name_text_text: |
-            Michigan Central
-            Railroad
+          Michigan Central
+          Railroad
         power_text_text: |
-            Purchaser receives
-            30% of MC & sets par price.
-            May not be sold to a public company.
+          Purchaser receives
+          30% of MC & sets par price.
+          May not be sold to a public company.
         cost_text_text: "Cost: $250"
         revenue_text_text: "Revenue: $40"
-        closes_text_text: "Closes: In RED phase or when purchases a train"
+        closes_text_text: "Closes: In RED phase or when acquires a train"
 
     MP:
       _:
         asset_interior_box_fill: ${colour/scale/green_1}
         long_name_text_text: |
-            Missouri Pacific
-            Railroad
+          Missouri Pacific
+          Railroad
         power_text_text: |
-            Purchaser receives
-            30% of MP & sets par price.
-            May not be sold to a public company.
+          Purchaser receives
+          30% of MP & sets par price.
+          May not be sold to a public company.
         cost_text_text: "Cost: $250"
         revenue_text_text: "Revenue: $40"
-        closes_text_text: "Closes: In RED phase or when purchases a train"
+        closes_text_text: "Closes: In RED phase or when acquires a train"
 
     NKP:
       _:
         asset_interior_box_fill: ${colour/scale/green_1}
         long_name_text_text: |
-            New York, Chicago
-            & St. Louis Railroad
+          New York, Chicago
+          & St. Louis Railroad
         power_text_text: |
-            Purchaser receives
-            30% of NKP & sets par price.
-            May not be sold to a public company.
+          Purchaser receives
+          30% of NKP & sets par price.
+          May not be sold to a public company.
         cost_text_text: "Cost: $250"
         revenue_text_text: "Revenue: $40"
-        closes_text_text: "Closes: In RED phase or when purchases a train"
+        closes_text_text: "Closes: In RED phase or when acquires a train"
 
     NW:
       _:
         asset_interior_box_fill: ${colour/scale/green_1}
         long_name_text_text: |
-            Norfolk & Western
-            Railway
+          Norfolk & Western
+          Railway
         power_text_text: |
-            Purchaser receives
-            30% of NW & sets par price.
-            May not be sold to a public company.
+          Purchaser receives
+          30% of NW & sets par price.
+          May not be sold to a public company.
         cost_text_text: "Cost: $250"
         revenue_text_text: "Revenue: $40"
-        closes_text_text: "Closes: In RED phase or when purchases a train"
+        closes_text_text: "Closes: In RED phase or when acquires a train"
 
     OS&H:
       _:
         asset_interior_box_fill: ${colour/scale/green_1}
         long_name_text_text: |
-            Ontario, Simcoe
-            & Huron
+          Ontario, Simcoe
+          & Huron
         power_text_text: |
-            Purchaser receives
-            30% of OS&H & sets par price.
-            May not be sold to a public company.
+          Purchaser receives
+          30% of OS&H & sets par price.
+          May not be sold to a public company.
         cost_text_text: "Cost: $250"
         revenue_text_text: "Revenue: $40"
-        closes_text_text: "Closes: In RED phase or when purchases a train"
+        closes_text_text: "Closes: In RED phase or when acquires a train"
 
 train:
-
   index:
     2T:
       _:
@@ -812,116 +730,116 @@ train:
 
     p1Pa:
       _:
-        asset_interior_box_fill: ${colour/xxp/M_BLUE}
-        rust_bar_box_fill: ${colour/xxp/L_RED}
+        asset_interior_box_fill: ${colour/wikipedia/bleu_de_france}
+        rust_bar_box_fill: ${colour/wikipedia/cerise}
         long_name_text_text: "1"
         cost_text_text:
         rusted_text_text:
       model:
-        index:  "$[index_of (2)]"
+        index: "$[index_of (2)]"
 
     p2Pa:
       _:
-        asset_interior_box_fill: ${colour/xxp/M_BLUE}
-        rust_bar_box_fill: ${colour/xxp/L_RED}
+        asset_interior_box_fill: ${colour/wikipedia/bleu_de_france}
+        rust_bar_box_fill: ${colour/wikipedia/cerise}
         long_name_text_text: "2"
         cost_text_text:
         rusted_text_text:
       model:
-        index:  "$[index_of (2)]"
+        index: "$[index_of (2)]"
 
     p3Pa:
       _:
-        asset_interior_box_fill: ${colour/xxp/M_BLUE}
-        rust_bar_box_fill: ${colour/xxp/L_RED}
+        asset_interior_box_fill: ${colour/wikipedia/bleu_de_france}
+        rust_bar_box_fill: ${colour/wikipedia/cerise}
         long_name_text_text: "3"
         cost_text_text:
         rusted_text_text:
       model:
-        index:  "$[index_of (2)]"
+        index: "$[index_of (2)]"
 
     p4Pa:
       _:
-        asset_interior_box_fill: ${colour/xxp/M_BLUE}
-        rust_bar_box_fill: ${colour/xxp/L_RED}
+        asset_interior_box_fill: ${colour/wikipedia/bleu_de_france}
+        rust_bar_box_fill: ${colour/wikipedia/cerise}
         long_name_text_text: "4"
         cost_text_text:
         rusted_text_text:
       model:
-        index:  "$[index_of (2)]"
+        index: "$[index_of (2)]"
 
     p5Pa:
       _:
-        asset_interior_box_fill: ${colour/xxp/M_BLUE}
-        rust_bar_box_fill: ${colour/xxp/L_RED}
+        asset_interior_box_fill: ${colour/wikipedia/bleu_de_france}
+        rust_bar_box_fill: ${colour/wikipedia/cerise}
         long_name_text_text: "5"
         cost_text_text:
         rusted_text_text:
       model:
-        index:  "$[index_of (2)]"
+        index: "$[index_of (2)]"
 
     p1Pb:
       _:
-        asset_interior_box_fill: ${colour/xxp/L_RED}
-        rust_bar_box_fill: ${colour/xxp/M_BLUE}
+        asset_interior_box_fill: ${colour/wikipedia/cerise}
+        rust_bar_box_fill: ${colour/wikipedia/bleu_de_france}
         long_name_text_text: "1"
         cost_text_text:
         rusted_text_text:
       model:
-        index:  "$[index_of (2)]"
+        index: "$[index_of (2)]"
 
     p2Pb:
       _:
-        asset_interior_box_fill: ${colour/xxp/L_RED}
-        rust_bar_box_fill: ${colour/xxp/M_BLUE}
+        asset_interior_box_fill: ${colour/wikipedia/cerise}
+        rust_bar_box_fill: ${colour/wikipedia/bleu_de_france}
         long_name_text_text: "2"
         cost_text_text:
         rusted_text_text:
       model:
-        index:  "$[index_of (2)]"
+        index: "$[index_of (2)]"
 
     p3Pb:
       _:
-        asset_interior_box_fill: ${colour/xxp/L_RED}
-        rust_bar_box_fill: ${colour/xxp/M_BLUE}
+        asset_interior_box_fill: ${colour/wikipedia/cerise}
+        rust_bar_box_fill: ${colour/wikipedia/bleu_de_france}
         long_name_text_text: "3"
         cost_text_text:
         rusted_text_text:
       model:
-        index:  "$[index_of (2)]"
+        index: "$[index_of (2)]"
 
     p4Pb:
       _:
-        asset_interior_box_fill: ${colour/xxp/L_RED}
-        rust_bar_box_fill: ${colour/xxp/M_BLUE}
+        asset_interior_box_fill: ${colour/wikipedia/cerise}
+        rust_bar_box_fill: ${colour/wikipedia/bleu_de_france}
         long_name_text_text: "4"
         cost_text_text:
         rusted_text_text:
       model:
-        index:  "$[index_of (2)]"
+        index: "$[index_of (2)]"
 
     p5Pb:
       _:
-        asset_interior_box_fill: ${colour/xxp/L_RED}
-        rust_bar_box_fill: ${colour/xxp/M_BLUE}
+        asset_interior_box_fill: ${colour/wikipedia/cerise}
+        rust_bar_box_fill: ${colour/wikipedia/bleu_de_france}
         long_name_text_text: "5"
         cost_text_text:
         rusted_text_text:
       model:
-        index:  "$[index_of (2)]"
+        index: "$[index_of (2)]"
 
     xx_notecard:
       _:
         long_name_text_text: |
-            The second set of
-            # cards & extra
-            C&P charters are
-            spares to ease bulk
-            production of the
-            game.
+          The second set of
+          # cards & extra
+          C&P charters are
+          spares to ease bulk
+          production of the
+          game.
         long_name_text_size: 12
         cost_text_text:
         rusted_text_text:
 
       model:
-        index:  "$[index_of (1)]"
+        index: "$[index_of (1)]"

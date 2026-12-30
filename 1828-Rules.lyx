@@ -1,37 +1,37 @@
-#LyX 2.3 created this file. For more info see http://www.lyx.org/
-\lyxformat 544
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
 \begin_document
 \begin_header
 \save_transient_properties true
 \origin unavailable
 \textclass article
 \begin_preamble
-%\usepackage{draftwatermark}
-%\SetWatermarkText{\textsc{Prototype}}
-% \SetWatermarkColor[rgb]{0.8,0.9,0.8 }
-%\SetWatermarkFontSize{1cm}
-%\SetWatermarkScale{5}
+\usepackage{draftwatermark}
+\SetWatermarkText{\textsc{Prototype}}
+% \SetWatermarkColor[rgb]{0.8,0.9,0.8}
+\SetWatermarkFontSize{1cm}
+\SetWatermarkScale{5}
 
 \usepackage[missing=Help!,notags={No tags?},dirty=dirty]{gitinfo2}
 
+\PassOptionsToPackage{UKenglish}{babel}
 \usepackage[UKenglish]{babel}% http://ctan.org/pkg/babel
-\usepackage{lipsum}
 \usepackage{fancyhdr}
 \usepackage[UKenglish]{datetime}
 \usepackage{lastpage}
+\usepackage{lipsum}
 
 \usepackage{hyperref}
 \hypersetup{
-plainpages    = true,
-         breaklinks    = true,% not default in dvips mode, so we must specify
-         hypertexnames = false,%not ideal, but needed when pagenums duplicate (`i' vs. `1')
-         pageanchor    = true,
-         pagecolor     = blue,
-         anchorcolor   = blue,
-         colorlinks    = true, %Colours links instead of ugly boxes
-         urlcolor      = blue, %Colour for external hyperlinks
-         linkcolor     = blue, %Colour of internal links
-         citecolor     = red %Colour of citations
+  plainpages    = true,
+  breaklinks    = true,% not default in dvips mode, so we must specify
+  hypertexnames = false,%not ideal, but needed when pagenums duplicate (`i' vs. `1')
+  pageanchor    = true,
+  anchorcolor   = blue,
+  colorlinks    = true, %Colours links instead of ugly boxes
+  urlcolor      = blue, %Colour for external hyperlinks
+  linkcolor     = blue, %Colour of internal links
+  citecolor     = red %Colour of citations
 }
 
 \fancyhf{}
@@ -40,7 +40,8 @@ plainpages    = true,
 \renewcommand{\footrulewidth}{1pt}
 
 \fancyhead[C]{1828 English Rules}
-\fancyhead[LE,RO]{\textit{ \nouppercase{\leftmark}} }
+\fancyhead[LE,RO]{\textit{
+\nouppercase{\leftmark}} }
 \fancyhead[LO,RE]{\textit{ \nouppercase{\rightmark}} }
 
 \fancyfoot[LE,RO]{ Version: \gitFirstTagDescribe}
@@ -49,6 +50,11 @@ plainpages    = true,
 \fancyfoot[C]{Page: \thepage\  of  \pageref{LastPage}}
 
 \pagestyle{fancy}
+
+
+% Added by lyx2lyx
+\setlength{\parskip}{\medskipamount}
+\setlength{\parindent}{0pt}
 \end_preamble
 \options ,UKenglish
 \use_default_options true
@@ -58,11 +64,11 @@ eqs-within-sections
 figs-within-sections
 tabs-within-sections
 \end_modules
-\maintain_unincluded_children false
+\maintain_unincluded_children no
 \language english
 \language_package default
-\inputencoding auto
-\fontencoding global
+\inputencoding auto-legacy
+\fontencoding auto
 \font_roman "times" "default"
 \font_sans "berasans" "default"
 \font_typewriter "default" "default"
@@ -70,7 +76,9 @@ tabs-within-sections
 \font_default_family default
 \use_non_tex_fonts false
 \font_sc true
-\font_osf false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
 \font_sf_scale 100 100
 \font_tt_scale 100 100
 \use_microtype false
@@ -80,10 +88,12 @@ tabs-within-sections
 \output_sync 0
 \bibtex_command default
 \index_command default
+\float_placement class
+\float_alignment class
 \paperfontsize 10
 \spacing single
 \use_hyperref false
-\papersize letterpaper
+\papersize letter
 \use_geometry true
 \use_package amsmath 1
 \use_package amssymb 1
@@ -102,9 +112,19 @@ tabs-within-sections
 \use_indices false
 \paperorientation portrait
 \suppress_date true
-\justification true
-\use_refstyle 1
+\justification default
+\crossref_package refstyle
+\use_formatted_ref 0
 \use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
 \index Index
 \shortcut idx
 \color #008000
@@ -117,8 +137,8 @@ tabs-within-sections
 \columnsep 1cm
 \secnumdepth 5
 \tocdepth 5
-\paragraph_separation skip
-\defskip medskip
+\paragraph_separation indent
+\paragraph_indentation default
 \is_math_indent 0
 \math_numbering_side default
 \quotes_style english
@@ -126,11 +146,17 @@ tabs-within-sections
 \papercolumns 2
 \papersides 2
 \paperpagestyle fancy
+\tablestyle default
 \tracking_changes false
 \output_changes false
+\change_bars false
+\postpone_fragile_content false
 \html_math_output 0
 \html_css_as_file 0
 \html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
 \end_header
 
 \begin_body
@@ -138,7 +164,7 @@ tabs-within-sections
 \begin_layout Title
 \begin_inset Graphics
 	filename masthead.jpg
-	height 7in
+	special height=7in
 
 \end_inset
 
@@ -150,7 +176,8 @@ English Rules
 \begin_inset Newline newline
 \end_inset
 
-Game design: J C Lawrence
+Game design:
+ J C Lawrence
 \end_layout
 
 \begin_layout Standard
@@ -203,12 +230,15 @@ In 1828 construction began on the
 \noun on
 Baltimore & Ohio Railroad
 \noun default
- in Baltimore, Maryland, with Charles Carroll of 
+ in Baltimore,
+ Maryland,
+ with Charles Carroll of 
 \lang british
 Carrollton
 \lang english
  laying the first stone of the Carrollton Viaduct.
- In 1828, the rush to trains had started.
+ In 1828,
+ the rush to trains had started.
 \end_layout
 
 \begin_layout Standard
@@ -216,6 +246,29 @@ The player with the largest net worth at the end of the game wins (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-End"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "sec:Game-End"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand vpageref
+reference "sec:Game-End"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
 
 \end_inset
 
@@ -254,16 +307,22 @@ name "sec:Components"
 \end_layout
 
 \begin_layout Itemize
-Many track tiles (yellow, green and brown).
+Many track tiles (yellow,
+ green and brown).
 \end_layout
 
 \begin_layout Itemize
-38 trains (6 yellow, 9 green, 4 blue, 6 brown, 4 red, 3 gray, 6 purple).
+38 trains (6 yellow,
+ 9 green,
+ 4 blue,
+ 6 brown,
+ 4 red,
+ 3 gray,
+ 6 purple).
 \end_layout
 
 \begin_layout Itemize
-2 sets of 5 player number cards numbered 1 through 5 (one set blue & one
- set red).
+2 sets of 5 player number cards numbered 1 through 5 (one set blue & one set red).
 \end_layout
 
 \begin_layout Itemize
@@ -366,19 +425,19 @@ name "sec:Etiquette"
 \end_layout
 
 \begin_layout Itemize
-To help the game progress smoothly, each player should consider their upcoming
- choices while other players are taking their turns.
+To help the game progress smoothly,
+ each player should consider their upcoming choices while other players are taking their turns.
 \end_layout
 
 \begin_layout Itemize
-Use of paper, pencils/pens, calculators and similar aids is recommended
- to assist players in making timely and accurate decisions.
+Use of paper,
+ pencils/pens,
+ calculators and similar aids is recommended to assist players in making timely and accurate decisions.
 \end_layout
 
 \begin_layout Itemize
-Players should act simultaneously when doing so would not otherwise affect
- the game, such as when operating public companies whose choices do not
- affect each other.
+Players should act simultaneously when doing so would not otherwise affect the game,
+ such as when operating public companies whose choices do not affect each other.
 \end_layout
 
 \begin_layout Part
@@ -404,13 +463,14 @@ name "sec:Game-Setup"
 \end_layout
 
 \begin_layout Itemize
-Place the map, Stock Market, public company charters, shares and track tiles
- where they can be easily seen and accessed.
+Place the map,
+ Stock Market,
+ public company charters,
+ shares and track tiles where they can be easily seen and accessed.
 \end_layout
 
 \begin_layout Itemize
-Pick otherwise unused areas around the board to serve as the IPO and Bank
- Pool
+Pick otherwise unused areas around the board to serve as the IPO and Bank Pool
 \emph on
  (components not provided at this time).
 \end_layout
@@ -432,8 +492,7 @@ Place the merger marker near the Stock Market.
 \end_layout
 
 \begin_layout Itemize
-Put two coal tokens on the Virginia Coalfields (K11) and one on the Virginia
- Coalfields Tunnel (K13).
+Put two coal tokens on the Virginia Coalfields (K11) and one on the Virginia Coalfields Tunnel (K13).
 \end_layout
 
 \begin_layout Itemize
@@ -445,26 +504,29 @@ Cobourg & Peterborough Railway
 \end_layout
 
 \begin_layout Itemize
-Randomly discard two (5-player), three (4-player) or four (3-player) $250
- private companies from the game.
+Randomly discard two (5-player),
+ three (4-player) or four (3-player) $250 private companies from the game.
 \end_layout
 
 \begin_deeper
 \begin_layout Standard
 
 \emph on
-In games with players new to 1828, it is recommended that one or more of
- the 
+In games with players new to 1828,
+ it is recommended that one or more of the 
 \noun on
 Grand Trunk
 \noun default
-; 
+;
+ 
 \noun on
-Norfolk & Western; 
+Norfolk & Western;
+ 
 \noun default
 and
 \noun on
- Ontario, Simcoe & Huron
+ Ontario,
+ Simcoe & Huron
 \noun default
  private companies remain in the game.
 \end_layout
@@ -488,7 +550,8 @@ Arrange the private companies in six rows by cost:
 \noun on
 $20 Schuylkill Valley Navigation
 \noun default
- and to its right, 
+ and to its right,
+ 
 \noun on
 Saint Clair Tunnel.
 \end_layout
@@ -507,7 +570,8 @@ $40 Champlain & St.
 \noun on
 $80 Delaware & Hudson Railroad 
 \noun default
-and to its right, 
+and to its right,
+ 
 \noun on
 Cobourg & Peterborough Railway
 \noun default
@@ -519,7 +583,8 @@ Cobourg & Peterborough Railway
 \noun on
 $120 Mohawk & Hudson Railroad 
 \noun default
-and to its right, 
+and to its right,
+ 
 \noun on
 Erie & Kalamazoo Railroad
 \noun default
@@ -539,7 +604,8 @@ $160 Camden & Amboy Railroad
 \noun on
 $250 
 \noun default
-(those not discarded above, randomly ordered from left to right).
+(those not discarded above,
+ randomly ordered from left to right).
 \end_layout
 
 \end_deeper
@@ -556,14 +622,11 @@ Camden & Amboy
 \end_layout
 
 \begin_layout Itemize
-Place the matching 20% director's share certificate and a matching 10% share
- certificate on each $250 private company in play and the rest of those
- company's shares on the IPO.
+Place the matching 20% director's share certificate and a matching 10% share certificate on each $250 private company in play and the rest of those company's shares on the IPO.
 \end_layout
 
 \begin_layout Itemize
-Separate the player number cards by colour and discard the player number
- cards with numbers larger than the player count.
+Separate the player number cards by colour and discard the player number cards with numbers larger than the player count.
 \end_layout
 
 \begin_layout Itemize
@@ -571,8 +634,8 @@ Set one colour of player number cards aside but still in easy reach.
 \end_layout
 
 \begin_layout Itemize
-Randomly assign the remaining player number cards of other colour, one card
- per player.
+Randomly assign the remaining player number cards of other colour,
+ one card per player.
 \end_layout
 
 \begin_layout Itemize
@@ -583,20 +646,25 @@ money:
 
 \begin_deeper
 \begin_layout Itemize
-3-players: $800
+3-players:
+ $800
 \end_layout
 
 \begin_layout Itemize
-4-players: $700
+4-players:
+ $700
 \end_layout
 
 \begin_layout Itemize
-5-players: $620
+5-players:
+ $620
 \end_layout
 
 \end_deeper
 \begin_layout Standard
 \begin_inset Float table
+placement document
+alignment document
 wide true
 sideways false
 status open
@@ -903,7 +971,8 @@ Yellow & Green
 \begin_inset Text
 
 \begin_layout Plain Layout
-Yellow, Green & Blue 
+Yellow,
+ Green & Blue 
 \end_layout
 
 \end_inset
@@ -959,7 +1028,8 @@ $350
 \begin_inset Text
 
 \begin_layout Plain Layout
-Yellow, Green & Brown
+Yellow,
+ Green & Brown
 \end_layout
 
 \end_inset
@@ -977,7 +1047,9 @@ Yellow, Green & Brown
 \begin_inset Text
 
 \begin_layout Plain Layout
-Yellow, Green, Blue & Brown
+Yellow,
+ Green,
+ Blue & Brown
 \end_layout
 
 \end_inset
@@ -1033,7 +1105,8 @@ $650
 \begin_inset Text
 
 \begin_layout Plain Layout
-Yellow, Green & Brown
+Yellow,
+ Green & Brown
 \end_layout
 
 \end_inset
@@ -1051,7 +1124,9 @@ Yellow, Green & Brown
 \begin_inset Text
 
 \begin_layout Plain Layout
-Yellow, Green, Blue & Brown
+Yellow,
+ Green,
+ Blue & Brown
 \end_layout
 
 \end_inset
@@ -1107,7 +1182,8 @@ $800
 \begin_inset Text
 
 \begin_layout Plain Layout
-Yellow, Green & Brown
+Yellow,
+ Green & Brown
 \end_layout
 
 \end_inset
@@ -1125,7 +1201,9 @@ Yellow, Green & Brown
 \begin_inset Text
 
 \begin_layout Plain Layout
-Yellow, Green, Blue & Brown
+Yellow,
+ Green,
+ Blue & Brown
 \end_layout
 
 \end_inset
@@ -1185,7 +1263,8 @@ $900
 \begin_inset Text
 
 \begin_layout Plain Layout
-Yellow, Green & Brown
+Yellow,
+ Green & Brown
 \end_layout
 
 \end_inset
@@ -1258,6 +1337,7 @@ name "sec:game-overview"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Private-Auction"
+nolink "false"
 
 \end_inset
 
@@ -1265,8 +1345,8 @@ reference "sec:Private-Auction"
 \end_layout
 
 \begin_layout Itemize
-After auctioning the private companies, the game consists of an alternating
- series of Stock Rounds and sets of one to four Operating Rounds
+After auctioning the private companies,
+ the game consists of an alternating series of Stock Rounds and sets of one to four Operating Rounds
 \noun on
 .
  
@@ -1275,19 +1355,22 @@ The round marker is used to track the game's progress through the rounds.
 \end_layout
 
 \begin_layout Itemize
-In Stock Rounds, players may buy and sell shares of share companies, take
- and lose directorship of share companies (see 
+In Stock Rounds,
+ players may buy and sell shares of share companies,
+ take and lose directorship of share companies (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Companies"
+nolink "false"
 
 \end_inset
 
-), merge public companies into systems and float new public companies and
- systems (see 
+),
+ merge public companies into systems and float new public companies and systems (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Stock-Rounds"
+nolink "false"
 
 \end_inset
 
@@ -1297,11 +1380,12 @@ reference "sec:Stock-Rounds"
 
 \begin_deeper
 \begin_layout Itemize
-At the end of each Stock Round, the player order for the next Stock Round
- is determined by the order in which the players cease acting (see 
+At the end of each Stock Round,
+ the player order for the next Stock Round is determined by the order in which the players cease acting (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Stock-Round-overview"
+nolink "false"
 
 \end_inset
 
@@ -1313,11 +1397,11 @@ The number of Operating Rounds per set after a Stock Round
 \noun on
  
 \noun default
-is determined by the current game phase at the end of the Stock Round (see
- 
+is determined by the current game phase at the end of the Stock Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -1325,6 +1409,7 @@ reference "tab:Game-Phases"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -1338,13 +1423,17 @@ reference "sec:Game-Phases"
 In Operating Rounds
 \noun on
 ,
+
 \noun default
- share companies are operated by their directors: buying private companies
- from players, building track and stations, running and buying trains, and
- withholding or paying dividends to shareholders (see 
+ share companies are operated by their directors:
+ buying private companies from players,
+ building track and stations,
+ running and buying trains,
+ and withholding or paying dividends to shareholders (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Operating-Rounds"
+nolink "false"
 
 \end_inset
 
@@ -1354,11 +1443,11 @@ reference "sec:Operating-Rounds"
 
 \begin_deeper
 \begin_layout Itemize
-Share companies act in Operating Rounds in descending order of their stock
- prices (see 
+Share companies act in Operating Rounds in descending order of their stock prices (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:company-operating-order"
+nolink "false"
 
 \end_inset
 
@@ -1375,6 +1464,7 @@ yellow phase with the yellow trains (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -1382,6 +1472,7 @@ reference "tab:Game-Phases"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -1395,20 +1486,21 @@ Game phases are tied to their matching train colours (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
-) and change immediately when the first train of a new colour is bought
- by a share company.
+) and change immediately when the first train of a new colour is bought by a share company.
  
 \end_layout
 
 \begin_layout Itemize
-Additional par prices, track tile types and other changes accompany some
- game phase changes (see 
+Additional par prices,
+ track tile types and other changes accompany some game phase changes (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -1425,12 +1517,14 @@ and sets of Operating Rounds
 \noun on
  
 \noun default
-continues until the end of the game (a player is agreed to have won, a player
- bankrupts, a stock price reaches $500, or a complete set of Operating Rounds
- is finished in purple phase) (see 
+continues until the end of the game (a player is agreed to have won,
+ a player bankrupts,
+ a stock price reaches $500,
+ or a complete set of Operating Rounds is finished in purple phase) (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-End"
+nolink "false"
 
 \end_inset
 
@@ -1442,6 +1536,7 @@ The player with the largest net worth at the end of the game wins (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-End"
+nolink "false"
 
 \end_inset
 
@@ -1449,8 +1544,8 @@ reference "sec:Game-End"
 \end_layout
 
 \begin_layout Itemize
-The holdings of players, public companies and systems are public information
- and must be clearly displayed and visible to all players at all times.
+The holdings of players,
+ public companies and systems are public information and must be clearly displayed and visible to all players at all times.
 \end_layout
 
 \begin_layout Section
@@ -1476,9 +1571,8 @@ name "subsec:Private-auction-process"
 \end_layout
 
 \begin_layout Itemize
-The private auction starts with the player with the #1 player number card
- and proceeds in rotating player number card order, with the #1 player number
- card following the largest player number card.
+The private auction starts with the player with the #1 player number card and proceeds in rotating player number card order,
+ with the #1 player number card following the largest player number card.
 \end_layout
 
 \begin_layout Itemize
@@ -1487,8 +1581,8 @@ Each player in turn must do one of:
 
 \begin_deeper
 \begin_layout Itemize
-Buy and take a private company for its cost, subject to the following limitation
-s:
+Buy and take a private company for its cost,
+ subject to the following limitations:
 \end_layout
 
 \begin_deeper
@@ -1501,7 +1595,9 @@ It must be in the cheapest remaining row.
 \end_layout
 
 \begin_layout Itemize
-If it is in a row with other private companies ($20, $80, $120 or $250),
+If it is in a row with other private companies ($20,
+ $80,
+ $120 or $250),
  all other private companies in that row must already have bids.
 \end_layout
 
@@ -1514,6 +1610,7 @@ to resolve (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Private-auction-resolution"
+nolink "false"
 
 \end_inset
 
@@ -1529,14 +1626,13 @@ Bid on or increase their current bid any other remaining private company
 
 \begin_deeper
 \begin_layout Itemize
-A legal bid is any integer multiple of $5 that is larger than the face value
- of the private company and the largest bid currently on that private company.
+A legal bid is any integer multiple of $5 that is larger than the face value of the private company and the largest bid currently on that private company.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-If a player's bid on a $250 private company is overbid, their bid is returned
- to them and only the new larger bid remains on the private company.
+If a player's bid on a $250 private company is overbid,
+ their bid is returned to them and only the new larger bid remains on the private company.
 \end_layout
 
 \end_deeper
@@ -1553,8 +1649,7 @@ A player that has passed may still act on future turns in the private auction.
 \end_deeper
 \end_deeper
 \begin_layout Itemize
-If all players pass consecutively while one or more private companies remain
- 
+If all players pass consecutively while one or more private companies remain 
 \lang british
 un-bought
 \lang english
@@ -1564,10 +1659,12 @@ un-bought
 \begin_deeper
 \begin_layout Itemize
 All private companies with bids are auctioned or awarded for their bid,
- cheapest to most expensive, left to right (see 
+ cheapest to most expensive,
+ left to right (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Private-auction-resolution"
+nolink "false"
 
 \end_inset
 
@@ -1576,27 +1673,27 @@ reference "subsec:Private-auction-resolution"
 
 \begin_deeper
 \begin_layout Itemize
-If it has exactly one bid, that bidder takes the private company for the
- cost of their bid.
+If it has exactly one bid,
+ that bidder takes the private company for the cost of their bid.
  
 \end_layout
 
 \begin_layout Itemize
-If it has more than one bid, those players auction the private company among
- themselves:
+If it has more than one bid,
+ those players auction the private company among themselves:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Each player, in rotating order of increasing bids and starting with the
- player with the lowest bid, either raises their bid on the private company
- to a multiple of $5 more than the current highest bid on the private company,
+Each player,
+ in rotating order of increasing bids and starting with the player with the lowest bid,
+ either raises their bid on the private company to a multiple of $5 more than the current highest bid on the private company,
  or passes and drops out of the auction for that private company.
 \end_layout
 
 \begin_layout Itemize
-When only one bidder remains, that player takes the private company for
- the cost of their bid and the other bidders recover their bids.
+When only one bidder remains,
+ that player takes the private company for the cost of their bid and the other bidders recover their bids.
 \end_layout
 
 \end_deeper
@@ -1611,15 +1708,18 @@ then pay their revenue to their owning players.
 
 \begin_deeper
 \begin_layout Description
-Exception: The 
+Exception:
+ The 
 \noun on
 Cobourg & Peterborough Railway
 \noun default
-, if owned by a player, pays a special revenue of $15 and does not place
- a yellow track tile (see 
+,
+ if owned by a player,
+ pays a special revenue of $15 and does not place a yellow track tile (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Cobourg-&-Peterborough"
+nolink "false"
 
 \end_inset
 
@@ -1628,19 +1728,18 @@ reference "par:Cobourg-&-Peterborough"
 
 \end_deeper
 \begin_layout Itemize
-The auction resumes with the next player in rotating player number card
- order.
+The auction resumes with the next player in rotating player number card order.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-When all private companies have been purchased, the private auction ends:
+When all private companies have been purchased,
+ the private auction ends:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-The Stock Round starts with the next player in rotating player number card
- order.
+The Stock Round starts with the next player in rotating player number card order.
 \end_layout
 
 \end_deeper
@@ -1656,47 +1755,47 @@ name "subsec:Private-auction-resolution"
 \end_layout
 
 \begin_layout Itemize
-After a player buys a private company, the new cheapest and left-most private
- company is checked for bids:
+After a player buys a private company,
+ the new cheapest and left-most private company is checked for bids:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-If it is the first of a row of multiple private companies with the same
- cost and one or more of them doesn't have a bid, then it is the next players
- turn, following from the player whose purchase of a private company or
- pass triggered the private auction resolution.
+If it is the first of a row of multiple private companies with the same cost and one or more of them doesn't have a bid,
+ then it is the next players turn,
+ following from the player whose purchase of a private company or pass triggered the private auction resolution.
 \end_layout
 
 \begin_layout Itemize
-If it has exactly one bid, that bidder takes the private company for the
- cost of their bid.
+If it has exactly one bid,
+ that bidder takes the private company for the cost of their bid.
  
 \end_layout
 
 \begin_layout Itemize
-If it has more than one bid, those players auction the private company among
- themselves:
+If it has more than one bid,
+ those players auction the private company among themselves:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Each player, in rotating order of increasing bids and starting with the
- player with the lowest bid, either raises their bid on the private company
- to a multiple of $5 more than the current highest bid on the private company,
+Each player,
+ in rotating order of increasing bids and starting with the player with the lowest bid,
+ either raises their bid on the private company to a multiple of $5 more than the current highest bid on the private company,
  or passes and drops out of the auction for that private company.
 \end_layout
 
 \begin_layout Itemize
-When only one bidder remains, that player takes the private company for
- the cost of their bid and the other bidders recover their bids.
+When only one bidder remains,
+ that player takes the private company for the cost of their bid and the other bidders recover their bids.
 \end_layout
 
 \end_deeper
 \end_deeper
 \begin_layout Itemize
-This process repeats if the next cheapest and left-most private company
- has one or more bids, until one of the following: 
+This process repeats if the next cheapest and left-most private company has one or more bids,
+ until one of the following:
+ 
 \end_layout
 
 \begin_deeper
@@ -1705,8 +1804,7 @@ A private company with no bids is reached.
 \end_layout
 
 \begin_layout Itemize
-A row of private companies with the same cost is reached and one or more
- of them doesn't have a bid.
+A row of private companies with the same cost is reached and one or more of them doesn't have a bid.
 \end_layout
 
 \begin_layout Itemize
@@ -1714,8 +1812,8 @@ All the private companies have been purchased.
 \end_layout
 
 \begin_layout Standard
-In which case it is the next player's turn, following from the player whose
- purchase of a private company or pass triggered the private auction resolution.
+In which case it is the next player's turn,
+ following from the player whose purchase of a private company or pass triggered the private auction resolution.
 \end_layout
 
 \end_deeper
@@ -1744,16 +1842,17 @@ Winning bids and purchase costs are paid to the bank.
 \end_layout
 
 \begin_layout Itemize
-When the one of the $250 private companies is purchased, its owner must
- immediately set the par value and stock price of the matching public company
- to one of the yellow par value
+When the one of the $250 private companies is purchased,
+ its owner must immediately set the par value and stock price of the matching public company to one of the yellow par value
 \noun on
 s
 \noun default
- ($67, $71 or $79) (see 
+ ($67,
+ $71 or $79) (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
@@ -1783,18 +1882,17 @@ name "subsec:Stock-Round-overview"
 \end_layout
 
 \begin_layout Itemize
-Stock Rounds start with the player with the #1 player number card and proceed
- in rotating player number card order with the #1 player number card following
- the largest player number card.
+Stock Rounds start with the player with the #1 player number card and proceed in rotating player number card order with the #1 player number card following the largest player number card.
 \end_layout
 
 \begin_deeper
 \begin_layout Description
-Exception: The first Stock Round after the private auction starts with the
- next player in rotating player number card order (see 
+Exception:
+ The first Stock Round after the private auction starts with the next player in rotating player number card order (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Private-auction-process"
+nolink "false"
 
 \end_inset
 
@@ -1803,8 +1901,7 @@ reference "subsec:Private-auction-process"
 
 \end_deeper
 \begin_layout Itemize
-On their turn a player may pass or do any or all of the following in the
- following order:
+On their turn a player may pass or do any or all of the following in the following order:
 \end_layout
 
 \begin_deeper
@@ -1813,6 +1910,7 @@ Sell shares of one or more share companies (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -1829,6 +1927,7 @@ Buy a single stock certificate from either the bank pool or IPO (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buying-shares"
+nolink "false"
 
 \end_inset
 
@@ -1840,19 +1939,22 @@ Or:
 \end_layout
 
 \begin_layout Itemize
-Buy two stock certificates, each from either the bank pool or IPO, of a
- share company they direct and whose stock price is in the gray area of
- the stock market (see 
+Buy two stock certificates,
+ each from either the bank pool or IPO,
+ of a share company they direct and whose stock price is in the gray area of the stock market (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buying-shares"
+nolink "false"
 
 \end_inset
 
-, 
+,
+ 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "sec:Stock-Market"
+nolink "false"
 
 \end_inset
 
@@ -1860,6 +1962,7 @@ reference "sec:Stock-Market"
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "subsec:Company-directors"
+nolink "false"
 
 \end_inset
 
@@ -1875,6 +1978,7 @@ Merge two public companies into a system (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Merging-companies-into"
+nolink "false"
 
 \end_inset
 
@@ -1894,6 +1998,7 @@ Mohawk & Hudson Railroad
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Mohawk-&-Hudson"
+nolink "false"
 
 \end_inset
 
@@ -1906,6 +2011,7 @@ Sell shares of one or more share companies (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -1918,38 +2024,36 @@ Player purchases are limited to their available cash.
 \end_layout
 
 \begin_layout Itemize
-If a player passes, they may act in the Stock Round on their next or a later
- turn.
+If a player passes,
+ they may act in the Stock Round on their next or a later turn.
 \end_layout
 
 \begin_deeper
 \begin_layout Description
-Exception: The Stock Round ends immediately when all players pass consecutively.
+Exception:
+ The Stock Round ends immediately when all players pass consecutively.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-When players pass in the Stock Round, they take the lowest numbered available
- player number card of the other colour.
+When players pass in the Stock Round,
+ they take the lowest numbered available player number card of the other colour.
 \end_layout
 
 \begin_layout Itemize
-When players act instead of passing in the Stock Round, they return any
- player number card of the other colour that they have to the supply.
+When players act instead of passing in the Stock Round,
+ they return any player number card of the other colour that they have to the supply.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-The player with the next larger number card of the other colour then swaps
- their card for the returned card, repeating as necessary for the other
- players such that the other player number cards show the order in which
- those players passed and ceased acting in the Stock Round.
+The player with the next larger number card of the other colour then swaps their card for the returned card,
+ repeating as necessary for the other players such that the other player number cards show the order in which those players passed and ceased acting in the Stock Round.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-The Stock Round ends when all the player number cards of the other colour
- have been taken (all players have consecutively passed).
+The Stock Round ends when all the player number cards of the other colour have been taken (all players have consecutively passed).
 \end_layout
 
 \begin_deeper
@@ -1958,8 +2062,7 @@ The player number cards of the current colour are returned to the supply.
 \end_layout
 
 \begin_layout Itemize
-The player number cards of the other colour will determine the player order
- in the next Stock Round.
+The player number cards of the other colour will determine the player order in the next Stock Round.
 \end_layout
 
 \end_deeper
@@ -1968,14 +2071,16 @@ At the start of the first Stock Round in purple phase (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
-), blocking station markers are placed on the home stations of all companies
- with an un-bought director's share certificate (see 
+),
+ blocking station markers are placed on the home stations of all companies with an un-bought director's share certificate (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Public-Companies"
+nolink "false"
 
 \end_inset
 
@@ -1989,18 +2094,18 @@ If the
 \noun on
 Erie Railway (ERIE)
 \noun default
-, then blocking station markers are placed in both cities in Buffalo/Dunkirk
- (E15).
+,
+ then blocking station markers are placed in both cities in Buffalo/Dunkirk (E15).
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-At the end of each Stock Round, the stock prices of floated share companies
- with no shares in the IPO or Bank Pool are moved upwards on the Stock Market
- in operating order (see 
+At the end of each Stock Round,
+ the stock prices of floated share companies with no shares in the IPO or Bank Pool are moved upwards on the Stock Market in operating order (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:company-operating-order"
+nolink "false"
 
 \end_inset
 
@@ -2008,6 +2113,7 @@ reference "subsec:company-operating-order"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Stock-price-movement"
+nolink "false"
 
 \end_inset
 
@@ -2023,11 +2129,11 @@ set
 \begin_inset Quotes erd
 \end_inset
 
- following the Stock Round is controlled by the current game phase (see
- 
+ following the Stock Round is controlled by the current game phase (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -2055,6 +2161,7 @@ That are not a director's certificate (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Company-directors"
+nolink "false"
 
 \end_inset
 
@@ -2070,6 +2177,7 @@ Of share companies that have been parred (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
@@ -2087,33 +2195,30 @@ Sold certificates are placed in the bank pool.
 \end_layout
 
 \begin_layout Enumerate
-The selling player receives the current stock price of the share(s) in cash
- from the bank.
+The selling player receives the current stock price of the share(s) in cash from the bank.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-If multiple shares of a share company are sold on a player's turn, they
- are collectively sold for the current Stock Market price per share.
+If multiple shares of a share company are sold on a player's turn,
+ they are collectively sold for the current Stock Market price per share.
 \end_layout
 
 \end_deeper
 \begin_layout Enumerate
-The stock price marker of the sold shares is then moved down one space for
- each share sold of that company.
+The stock price marker of the sold shares is then moved down one space for each share sold of that company.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-If the stock price reaches the bottom of its column, it isn't moved any
- further.
+If the stock price reaches the bottom of its column,
+ it isn't moved any further.
 \end_layout
 
 \begin_layout Itemize
-If shares from multiple share companies are sold and their stock prices
- move into the same space on the Stock Market, the selling player must choose
- their relative order at that stock price, and they are placed below any
- stock markers already at that location.
+If shares from multiple share companies are sold and their stock prices move into the same space on the Stock Market,
+ the selling player must choose their relative order at that stock price,
+ and they are placed below any stock markers already at that location.
 \end_layout
 
 \end_deeper
@@ -2130,59 +2235,13 @@ name "subsec:Buying-shares"
 \end_layout
 
 \begin_layout Itemize
-Only one stock certificate can be bought per player-turn or action in the
- Stock Round.
-\end_layout
-
-\begin_deeper
-\begin_layout Description
-Exception: The director of a share company whose stock price is in the gray
- area of the Stock Market may buy shares of that company from the IPO and/or
- bank pool two at a time (see 
-\begin_inset CommandInset ref
-LatexCommand formatted
-reference "sec:Stock-Market"
-
-\end_inset
-
-).
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-A player cannot buy a certificate of a share company if they hold 60% or
- more of that company.
-\end_layout
-
-\begin_deeper
-\begin_layout Description
-Exception: Players may buy past 60% in a share company if the company's
- stock price is in the gray area of the Stock Market (see 
-\begin_inset CommandInset ref
-LatexCommand formatted
-reference "sec:Stock-Market"
-
-\end_inset
-
-).
-\end_layout
-
-\begin_layout Description
-Note: Exchanging the 
-\noun on
-Mohawk & Hudson Railroad
-\noun default
- private company for a 10% share of a company is not considered a purchase
- and as such is not subject to the 60% limit.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-The first available certificate of a public company is always the director's
- certificate (2 shares, 20%, one certificate - see 
+The first available certificate of a public company is always the director's certificate (2 shares,
+ 20%,
+ one certificate - see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
@@ -2190,19 +2249,25 @@ reference "subsec:Starting-or-floating"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Company-directors"
+nolink "false"
 
 \end_inset
 
 ).
 \end_layout
 
+\begin_layout Itemize
+Only one stock certificate can be bought per player-turn or action in the Stock Round.
+\end_layout
+
 \begin_deeper
 \begin_layout Description
-Exception: Director's certificates cannot be bought in purple phase (see
- 
+Exception:
+ The director of a share company whose stock price is in the gray area of the Stock Market may buy shares of that company from the IPO and/or bank pool two at a time (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
-reference "sec:Game-Phases"
+reference "sec:Stock-Market"
+nolink "false"
 
 \end_inset
 
@@ -2211,11 +2276,11 @@ reference "sec:Game-Phases"
 
 \end_deeper
 \begin_layout Itemize
-Players can buy non-director's certificates of share companies only if they
- have been parred (see 
+Players can buy non-director's certificates of share companies only if they have been parred (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
@@ -2223,9 +2288,53 @@ reference "subsec:Starting-or-floating"
 \end_layout
 
 \begin_layout Itemize
-A player cannot buy a certificate of a share company if they have sold any
- shares of that company (or constituent shells for a system) in the current
- Stock Round.
+A player cannot buy a certificate of a share company if they:
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Hold 60% or more of that company.
+\end_layout
+
+\begin_deeper
+\begin_layout Description
+Exception:
+ Players may buy past 60% in a share company if the company's stock price is in the gray area of the Stock Market (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "sec:Stock-Market"
+nolink "false"
+
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Description
+Note:
+ Exchanging the 
+\noun on
+Mohawk & Hudson Railroad
+\noun default
+ private company for a 10% share of a company is not considered a purchase and as such is not subject to the 60% limit.
+\end_layout
+
+\begin_layout Description
+Exception:
+ Director's certificates cannot be bought in purple phase (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "sec:Game-Phases"
+nolink "false"
+
+\end_inset
+
+).
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+Have sold any shares of that company (or constituent shells for a system) in the current Stock Round.
 \end_layout
 
 \begin_deeper
@@ -2234,11 +2343,11 @@ They may buy certificates of that share company in future Stock Rounds.
 \end_layout
 
 \begin_layout Itemize
-Failing to trade-up a single share from a public company merger in that
- Stock Round counts as a sale of a share of the resulting system (see 
+Failing to trade-up a single share from a public company merger in that Stock Round counts as a sale of a share of the resulting system (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -2246,6 +2355,7 @@ reference "subsec:Selling-shares"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Merging-companies-into"
+nolink "false"
 
 \end_inset
 
@@ -2253,9 +2363,10 @@ reference "subsec:Merging-companies-into"
 \end_layout
 
 \end_deeper
+\end_deeper
 \begin_layout Itemize
-The purchase price for share certificates is the number of shares represented
- by the certificate, multiplied by:
+The purchase price for share certificates is the number of shares represented by the certificate,
+ multiplied by:
 \end_layout
 
 \begin_deeper
@@ -2284,7 +2395,8 @@ the
 \begin_inset space ~
 \end_inset
 
-IPO: The par price of that company.
+IPO:
+ The par price of that company.
 \end_layout
 
 \begin_layout Description
@@ -2316,7 +2428,8 @@ bank
 \begin_inset space ~
 \end_inset
 
-pool: The current stock price of that company.
+pool:
+ The current stock price of that company.
 \end_layout
 
 \begin_layout Description
@@ -2352,7 +2465,8 @@ bank
 \begin_inset space ~
 \end_inset
 
-pool: The current stock price of that system.
+pool:
+ The current stock price of that system.
 \end_layout
 
 \end_deeper
@@ -2379,17 +2493,19 @@ name "subsec:Starting-or-floating"
 \end_layout
 
 \begin_layout Itemize
-The first available share certificate of a public company is always the
- director's certificate (2 shares, 20%, one certificate).
+The first available share certificate of a public company is always the director's certificate (2 shares,
+ 20%,
+ one certificate).
  
 \end_layout
 
 \begin_layout Itemize
-Directors' certificates can be bought from the IPO in any Stock Round, except
- during purple phase (see 
+Directors' certificates can be bought from the IPO in any Stock Round,
+ except during purple phase (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -2397,8 +2513,7 @@ reference "sec:Game-Phases"
 \end_layout
 
 \begin_layout Itemize
-The director's certificate of a public company can be bought from the IPO
- by:
+The director's certificate of a public company can be bought from the IPO by:
 \end_layout
 
 \begin_deeper
@@ -2407,11 +2522,12 @@ Placing all of the public company's shares in the IPO.
 \end_layout
 
 \begin_layout Enumerate
-Selecting an available par price for the public company, limited by the
- current game phase (see 
+Selecting an available par price for the public company,
+ limited by the current game phase (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -2419,11 +2535,12 @@ reference "sec:Game-Phases"
 \end_layout
 
 \begin_layout Enumerate
-Putting the public company's stock price marker in the matching box on the
- Stock Market, underneath any other markers already there (see 
+Putting the public company's stock price marker in the matching box on the Stock Market,
+ underneath any other markers already there (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Stock-Market"
+nolink "false"
 
 \end_inset
 
@@ -2431,11 +2548,11 @@ reference "sec:Stock-Market"
 \end_layout
 
 \begin_layout Enumerate
-Putting the public company's par price marker in the matching box on the
- par chart (see 
+Putting the public company's par price marker in the matching box on the par chart (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Stock-Market"
+nolink "false"
 
 \end_inset
 
@@ -2448,9 +2565,8 @@ Paying twice that value to the bank and taking the director's share certificate.
 
 \end_deeper
 \begin_layout Itemize
-After the 20% director's certificate of a public company has been parred
- and bought, the remaining shares of the public company are available for
- purchase in subsequent turns.
+After the 20% director's certificate of a public company has been parred and bought,
+ the remaining shares of the public company are available for purchase in subsequent turns.
 \end_layout
 
 \begin_layout Itemize
@@ -2471,6 +2587,7 @@ Three or four station markers (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Public-Companies"
+nolink "false"
 
 \end_inset
 
@@ -2478,16 +2595,15 @@ reference "tab:Public-Companies"
 \end_layout
 
 \begin_layout Itemize
-Money equal to 10 times the public company's par price is placed on the
- company's charter.
+Money equal to 10 times the public company's par price is placed on the company's charter.
 \end_layout
 
 \begin_layout Itemize
-The charter and control of the public company is given to the player holding
- the director's certificate (see 
+The charter and control of the public company is given to the player holding the director's certificate (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Company-directors"
+nolink "false"
 
 \end_inset
 
@@ -2504,18 +2620,20 @@ floated
 \begin_inset Quotes erd
 \end_inset
 
- will operate in all future Operating Rounds for the rest of the game (see
- 
+ will operate in all future Operating Rounds for the rest of the game (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Operating-Rounds"
+nolink "false"
 
 \end_inset
 
-), possibly as a component shell in a system (see 
+),
+ possibly as a component shell in a system (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Merging-companies-into"
+nolink "false"
 
 \end_inset
 
@@ -2523,6 +2641,7 @@ reference "subsec:Merging-companies-into"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -2552,8 +2671,7 @@ name "subsec:Merger-overview"
 \end_layout
 
 \begin_layout Itemize
-The acting player must be the director of at least one of the two public
- companies.
+The acting player must be the director of at least one of the two public companies.
 \end_layout
 
 \begin_layout Itemize
@@ -2570,7 +2688,8 @@ There are two forms of merger:
 
 \begin_deeper
 \begin_layout Itemize
-A pair of public companies, each floated in a previous Stock Round.
+A pair of public companies,
+ each floated in a previous Stock Round.
 \end_layout
 
 \begin_layout Standard
@@ -2578,8 +2697,9 @@ Or:
 \end_layout
 
 \begin_layout Itemize
-A pair of parred public companies, neither of which were floated in a previous
- Stock Round, but one or both must have been floated in this Stock Round.
+A pair of parred public companies,
+ neither of which were floated in a previous Stock Round,
+ but one or both must have been floated in this Stock Round.
 \end_layout
 
 \end_deeper
@@ -2599,6 +2719,7 @@ To merge two public companies into a system (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -2607,28 +2728,26 @@ reference "subsec:Systems"
 
 \begin_deeper
 \begin_layout Enumerate
-The acting player announces which of the two public companies will remain
- as the new system.
- The shares, station markers, stock price marker and par price marker used
- for the system will match the selected company.
+The acting player announces which of the two public companies will remain as the new system.
+ The shares,
+ station markers,
+ stock price marker and par price marker used for the system will match the selected company.
 \end_layout
 
 \begin_layout Enumerate
-The merger marker is placed on the stock price of the new system: moving
- up from the left-most of the two stock prices and then right across the
- top line of the stock market, the new stock price is the largest value
- that is not larger than the larger of the two stock prices plus half the
- smaller, rounding down.
+The merger marker is placed on the stock price of the new system:
+ moving up from the left-most of the two stock prices and then right across the top line of the stock market,
+ the new stock price is the largest value that is not larger than the larger of the two stock prices plus half the smaller,
+ rounding down.
  
 \end_layout
 
 \begin_layout Enumerate
-The other public company's charter is placed partially underneath the new
- system's charter so that each can be clearly seen and the assets of the
- two companies are combined (see 
+The other public company's charter is placed partially underneath the new system's charter so that each can be clearly seen and the assets of the two companies are combined (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -2637,18 +2756,19 @@ reference "subsec:Systems"
 
 \begin_deeper
 \begin_layout Itemize
-If only one of the two public companies had been floated, its treasury is
- discarded to the bank.
+If only one of the two public companies had been floated,
+ its treasury is discarded to the bank.
 \end_layout
 
 \begin_layout Itemize
-If the new system has two coal tokens, one is returned to the supply on
- the Virginia Coalfields (K11).
+If the new system has two coal tokens,
+ one is returned to the supply on the Virginia Coalfields (K11).
 \end_layout
 
 \begin_layout Itemize
-Station markers of the other public company on the map and on the new system's
- charter, if any, are replaced with the station markers of the new system.
+Station markers of the other public company on the map and on the new system's charter,
+ if any,
+ are replaced with the station markers of the new system.
 \end_layout
 
 \begin_deeper
@@ -2658,19 +2778,17 @@ If both merging public companies had station markers in the same hexagon:
 
 \begin_deeper
 \begin_layout Itemize
-One of the two station markers must be replaced with a blocking station
- marker (active player's choice) and the removed station marker is returned
- to the new system's charter.
+One of the two station markers must be replaced with a blocking station marker (active player's choice) and the removed station marker is returned to the new system's charter.
 \end_layout
 
 \end_deeper
 \end_deeper
 \begin_layout Itemize
-Any trains owned by the two public companies remain on the charters for
- their respective shells (see 
+Any trains owned by the two public companies remain on the charters for their respective shells (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -2679,19 +2797,17 @@ reference "subsec:Systems"
 
 \end_deeper
 \begin_layout Enumerate
-Players with an odd total number of shares of the two companies set-aside
- their choice of a single share of one of the constituent companies for
- trading up later in the merger process.
+Players with an odd total number of shares of the two companies set-aside their choice of a single share of one of the constituent companies for trading up later in the merger process.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-In order to acquire a single share to set-aside, a player that owns the
- director's certificate of a constituent company may trade the director's
- certificate for a pair of single certificates of that company (see 
+In order to acquire a single share to set-aside,
+ a player that owns the director's certificate of a constituent company may trade the director's certificate for a pair of single certificates of that company (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Share-trading-process"
+nolink "false"
 
 \end_inset
 
@@ -2700,11 +2816,11 @@ reference "par:Share-trading-process"
 
 \end_deeper
 \begin_layout Enumerate
-Players trade their shares of the two public companies for shares of the
- system (see 
+Players trade their shares of the two public companies for shares of the system (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Merger-failure"
+nolink "false"
 
 \end_inset
 
@@ -2713,17 +2829,16 @@ reference "par:Merger-failure"
 
 \begin_deeper
 \begin_layout Enumerate
-Starting with the acting player and proceeding in rotating player number
- card order:
+Starting with the acting player and proceeding in rotating player number card order:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Each player trades all pairs of shares they have of either and/or both merging
- public companies for single shares of the new system (see 
+Each player trades all pairs of shares they have of either and/or both merging public companies for single shares of the new system (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Share-trading-process"
+nolink "false"
 
 \end_inset
 
@@ -2732,12 +2847,11 @@ reference "par:Share-trading-process"
 
 \begin_deeper
 \begin_layout Itemize
-A player that owns the director's certificate of a constituent company may
- trade the director's certificate for a pair of single certificates of either
- or both the two companies (see 
+A player that owns the director's certificate of a constituent company may trade the director's certificate for a pair of single certificates of either or both the two companies (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Share-trading-process"
+nolink "false"
 
 \end_inset
 
@@ -2747,9 +2861,8 @@ reference "par:Share-trading-process"
 \end_deeper
 \end_deeper
 \begin_layout Enumerate
-Starting with the next player in player number card order after the acting
- player and proceeding in rotating player number card order, ending with
- the currently acting player:
+Starting with the next player in player number card order after the acting player and proceeding in rotating player number card order,
+ ending with the currently acting player:
 \end_layout
 
 \begin_deeper
@@ -2759,12 +2872,11 @@ Each player must:
 
 \begin_deeper
 \begin_layout Itemize
-Trade any set-aside single share they have of the two public companies plus
- the difference between its current stock price and the merger stock price
- for a single share of the system if available (see 
+Trade any set-aside single share they have of the two public companies plus the difference between its current stock price and the merger stock price for a single share of the system if available (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Share-trading-process"
+nolink "false"
 
 \end_inset
 
@@ -2773,9 +2885,8 @@ reference "par:Share-trading-process"
 
 \begin_deeper
 \begin_layout Description
-Note: A player that sold a share of either of the two public companies in
- the current Stock Round cannot trade one share to a system share and must
- exchange that single share for its current stock price as below.
+Note:
+ A player that sold a share of either of the two public companies in the current Stock Round cannot trade one share to a system share and must exchange that single share for its current stock price as below.
 \end_layout
 
 \end_deeper
@@ -2784,17 +2895,16 @@ Or:
 \end_layout
 
 \begin_layout Itemize
-Discard that single share in exchange for its current stock price from the
- bank.
+Discard that single share in exchange for its current stock price from the bank.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-This counts as a sale of the system by that player in that Stock Round (see
- 
+This counts as a sale of the system by that player in that Stock Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -2806,14 +2916,14 @@ reference "subsec:Selling-shares"
 \end_deeper
 \end_deeper
 \begin_layout Enumerate
-All bank pool shares followed by all IPO shares of the merging public companies
- are traded for system shares.
- First pairs of shares, then any remaining single shares are traded up to
- system shares.
+All bank pool shares followed by all IPO shares of the merging public companies are traded for system shares.
+ First pairs of shares,
+ then any remaining single shares are traded up to system shares.
  Any remaining discarded shares are placed in the bank pool (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Share-trading-process"
+nolink "false"
 
 \end_inset
 
@@ -2837,16 +2947,15 @@ Systems
 \end_layout
 
 \begin_layout Enumerate
-The shares and markers of the other public company are discarded from the
- game.
+The shares and markers of the other public company are discarded from the game.
 \end_layout
 
 \begin_layout Enumerate
-The director of the new system must donate a 10% share certificate that
- they own of the new system to the new system's charter (see 
+The director of the new system must donate a 10% share certificate that they own of the new system to the new system's charter (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Merger-failure"
+nolink "false"
 
 \end_inset
 
@@ -2854,6 +2963,7 @@ reference "par:Merger-failure"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -2862,11 +2972,11 @@ reference "subsec:Systems"
 
 \begin_deeper
 \begin_layout Itemize
-The currently active player is the director of the new system unless another
- player owns more shares of the new system (see 
+The currently active player prior to the donation is the director of the new system unless another player owns more shares of the new system (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Company-directors"
+nolink "false"
 
 \end_inset
 
@@ -2874,17 +2984,16 @@ reference "subsec:Company-directors"
 \end_layout
 
 \begin_layout Itemize
-The donated share is placed on the new system's charter (the director receives
- no compensation for the donated share).
+The donated share is placed on the new system's charter (the director receives no compensation for the donated share).
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-The share donation may change which player is the director of the system
- (see 
+The share donation may change which player is the director of the system (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Company-directors"
+nolink "false"
 
 \end_inset
 
@@ -2892,6 +3001,7 @@ reference "subsec:Company-directors"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -2904,11 +3014,11 @@ Only one share can be donated to the system.
 \end_layout
 
 \begin_layout Itemize
-The paired charters and control of the system is given to the player holding
- the director's certificate (see 
+The paired charters and control of the system is given to the player holding the director's certificate (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Company-directors"
+nolink "false"
 
 \end_inset
 
@@ -2917,11 +3027,11 @@ reference "subsec:Company-directors"
 
 \end_deeper
 \begin_layout Enumerate
-Shares of the new system can be bought and/or sold after the merger in the
- normal manner for the then current stock price (see 
+Shares of the new system can be bought and/or sold after the merger in the normal manner for the then current stock price (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buying-shares"
+nolink "false"
 
 \end_inset
 
@@ -2929,6 +3039,7 @@ reference "subsec:Buying-shares"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -2937,17 +3048,17 @@ reference "subsec:Selling-shares"
 \end_layout
 
 \begin_layout Enumerate
-If one of the two public companies was not floated at the start of the merger
- process, when the merged company (system) floats:
+If one of the two public companies was not floated at the start of the merger process,
+ when the merged company (system) floats:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-The resulting system has floated when no more than 40% of the system shares
- remain in the IPO (see 
+The resulting system has floated when no more than 40% of the system shares remain in the IPO (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
@@ -2955,12 +3066,13 @@ reference "subsec:Starting-or-floating"
 \end_layout
 
 \begin_layout Itemize
-Six, seven or eight station markers matching the system are placed on the
- company's charter, matching the total number of station markers across
- both public companies (see 
+Six,
+ seven or eight station markers matching the system are placed on the company's charter,
+ matching the total number of station markers across both public companies (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Public-Companies"
+nolink "false"
 
 \end_inset
 
@@ -2968,8 +3080,7 @@ reference "tab:Public-Companies"
 \end_layout
 
 \begin_layout Itemize
-Money equal to 10 times the then current stock price is put on the system's
- charter as its treasury.
+Money equal to 10 times the then current stock price is put on the system's charter as its treasury.
 \end_layout
 
 \end_deeper
@@ -2986,8 +3097,8 @@ name "par:Share-trading-process"
 \end_layout
 
 \begin_layout Itemize
-Players trading into shares of the new system, take their system shares
- from:
+Players trading into shares of the new system,
+ take their system shares from:
 \end_layout
 
 \begin_deeper
@@ -3000,33 +3111,47 @@ Shares previously discarded in the trading process.
 \end_layout
 
 \begin_layout Enumerate
-Yet un-traded shares held by other players, giving them a share of the other
- public company.
+Yet un-traded shares held by other players,
+ giving them a share of the other public company.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-If the share taken was set-aside by the other player, the other player must
- give or take money to or from the bank to cover any difference in value
- between the share they received and the share that was taken.
+If the share taken was set-aside by the other player,
+ the other player must give or take money to or from the bank to cover any difference in value between the share they received and the share that was taken.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
 If the other player doesn't have enough cash to pay for the share they receive,
- they must instead discard the share and take the current stock value of
- the share that was taken from the bank in cash.
+ they must instead discard the share and take the current stock value of the share that was taken from the bank in cash.
  
 \end_layout
 
+\begin_deeper
+\begin_layout Itemize
+This counts as a sale of the system by that player in that Stock Round (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Selling-shares"
+nolink "false"
+
+\end_inset
+
+) but the stock price is not changed.
+\end_layout
+
+\end_deeper
 \end_deeper
 \end_deeper
 \begin_layout Enumerate
-The IPO, replacing it with a discarded share of the other public company.
+The IPO,
+ replacing it with a discarded share of the other public company.
 \end_layout
 
 \begin_layout Enumerate
-The bank pool, replacing it with a discarded share of the other public company.
+The bank pool,
+ replacing it with a discarded share of the other public company.
 \end_layout
 
 \end_deeper
@@ -3040,31 +3165,29 @@ Face-down system shares cannot be subsequently used during the trading process.
 \end_layout
 
 \begin_layout Itemize
-Face-down shares are turned face-up at the end of the trading process and
- are then available for use.
+Face-down shares are turned face-up at the end of the trading process and are then available for use.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-Shares given in exchange for a system share or discarded during the trading
- process are discarded shares.
+Shares given in exchange for a system share or discarded during the trading process are discarded shares.
 \end_layout
 
 \begin_layout Itemize
-If there are no more system shares for the player to trade up to, the player
- has insufficient money to pay for the trade-up, the player declines to
- pay for the trade-up, or the player has sold a share of one of the two
- merging companies earlier in that Stock Round, then the player must sell
- their single share to the bank pool for its current stock value.
+If there are no more system shares for the player to trade up to,
+ the player has insufficient money to pay for the trade-up,
+ the player declines to pay for the trade-up,
+ or the player has sold a share of one of the two merging companies earlier in that Stock Round,
+ then the player must sell their single share to the bank pool for its current stock value.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-This counts as a sale of a system share for that player in that Stock Round
- (see 
+This counts as a sale of a system share for that player in that Stock Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buying-shares"
+nolink "false"
 
 \end_inset
 
@@ -3073,8 +3196,8 @@ reference "subsec:Buying-shares"
 
 \end_deeper
 \begin_layout Itemize
-If there are no remaining system shares for the bank pool or IPO to trade
- up to, the shares to be traded are discarded.
+If there are no remaining system shares for the bank pool or IPO to trade up to,
+ the shares to be traded are discarded.
 \end_layout
 
 \begin_layout Itemize
@@ -3093,33 +3216,34 @@ name "par:Merger-failure"
 \end_layout
 
 \begin_layout Itemize
-If upon completion of the share trading process no player holds at least
- two shares and is thus the director of the company (see 
+If upon completion of the share trading process no player holds at least two shares and is thus the director of the company (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Company-directors"
+nolink "false"
 
 \end_inset
 
-), or the director does not have a 10% share certificate to donate to the
- new system (see 
+),
+ or the director does not have a 10% share certificate to donate to the new system (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Merger-process:"
+nolink "false"
 
 \end_inset
 
-), the merger has failed and all components and monies are returned to their
- prior positions.
+),
+ the merger has failed and all components and monies are returned to their prior positions.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-In this case the acting player is considered to have passed on their turn
- in the Stock Round (see 
+In this case the acting player is considered to have passed on their turn in the Stock Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Stock-Round-overview"
+nolink "false"
 
 \end_inset
 
@@ -3150,8 +3274,7 @@ name "subsec:Operating-round-General"
 \end_layout
 
 \begin_layout Enumerate
-Private companies pay their revenue (shown on their certificate) from the
- bank to their player or share company owners.
+Private companies pay their revenue (shown on their certificate) from the bank to their player or share company owners.
 \end_layout
 
 \begin_deeper
@@ -3160,11 +3283,12 @@ The
 \noun on
 Cobourg & Peterborough Railway
 \noun default
- private company, if owned by a player lays or upgrades a track tile and
- pays the resulting revenue (see 
+ private company,
+ if owned by a player lays or upgrades a track tile and pays the resulting revenue (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Cobourg-&-Peterborough"
+nolink "false"
 
 \end_inset
 
@@ -3177,6 +3301,7 @@ All floated share companies operate in operating order (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:company-operating-order"
+nolink "false"
 
 \end_inset
 
@@ -3199,6 +3324,7 @@ Floated share companies (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Companies"
+nolink "false"
 
 \end_inset
 
@@ -3207,24 +3333,27 @@ reference "sec:Companies"
 
 \begin_deeper
 \begin_layout Itemize
-Among share companies with the same stock prices but in different locations
- on the Stock Market, the company whose stock price marker is further right
- operates first.
+Among share companies with the same stock prices but in different locations on the Stock Market,
+ the company whose stock price marker is further right operates first.
 \end_layout
 
 \begin_layout Itemize
-The stock price markers of share companies in the same space of the Stock
- Market are stacked to indicate the order in which they'll operate, from
- the top down.
+The stock price markers of share companies in the same space of the Stock Market are stacked to indicate the order in which they'll operate,
+ from the top down.
+\end_layout
+
+\begin_layout Itemize
+Share companies that have operated in the current Operating Round cannot not operate again in that Operating Round.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-As share companies operate, their stock price markers are turned upside-down
- and moved to their new stock price location (see 
+As share companies operate,
+ their stock price markers are turned upside-down and moved to their new stock price location (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Stock-price-movement"
+nolink "false"
 
 \end_inset
 
@@ -3233,12 +3362,11 @@ reference "subsec:Stock-price-movement"
 
 \begin_deeper
 \begin_layout Itemize
-Stock price markers moving to the same space as other stock price markers
- are placed under other face-up stock price markers and on top of other
- face-down stock price markers (see 
+Stock price markers moving to the same space as other stock price markers are placed under other face-up stock price markers and on top of other face-down stock price markers (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Stock-price-movement"
+nolink "false"
 
 \end_inset
 
@@ -3247,16 +3375,12 @@ reference "subsec:Stock-price-movement"
 
 \end_deeper
 \begin_layout Itemize
-At the end of the Operating Round the upside-down stock price markers are
- turned face-up so that the bottom face-down marker becomes the top face-up
- marker.
- The result is that share companies sharing a space operate in the order
- in which their stock price markers arrived at that space.
+At the end of the Operating Round the upside-down stock price markers are turned face-up so that the bottom face-down marker becomes the top face-up marker.
+ The result is that share companies sharing a space operate in the order in which their stock price markers arrived at that space.
 \end_layout
 
 \begin_layout Itemize
-Each share company completes all of its actions in the Operating Round before
- the next share company operates.
+Each share company completes all of its actions in the Operating Round before the next share company operates.
 \end_layout
 
 \begin_layout Subsection
@@ -3280,11 +3404,11 @@ Share companies perform the following steps in order:
 \emph on
 If the first time the share company is operat
 \emph default
-ing) Place the company's home station marker(s) on its home station location(s)
- (see 
+ing) Place the company's home station marker(s) on its home station location(s) (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Public-Companies"
+nolink "false"
 
 \end_inset
 
@@ -3292,6 +3416,7 @@ reference "tab:Public-Companies"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -3307,6 +3432,7 @@ reference "subsec:Systems"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Build-track"
+nolink "false"
 
 \end_inset
 
@@ -3322,6 +3448,7 @@ reference "subsec:Build-track"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Place-station-marker"
+nolink "false"
 
 \end_inset
 
@@ -3333,6 +3460,7 @@ Run train(s) (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Run-train(s)"
+nolink "false"
 
 \end_inset
 
@@ -3344,6 +3472,7 @@ Pay or withhold dividends (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Pay-or-withhold"
+nolink "false"
 
 \end_inset
 
@@ -3359,6 +3488,7 @@ reference "subsec:Pay-or-withhold"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buy-train(s)"
+nolink "false"
 
 \end_inset
 
@@ -3366,6 +3496,7 @@ reference "subsec:Buy-train(s)"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Emergency-train-buying"
+nolink "false"
 
 \end_inset
 
@@ -3378,12 +3509,11 @@ reference "subsec:Emergency-train-buying"
 \emph on
 In green and later phases
 \emph default
-) Share companies may buy private companies with face values of less than
- $250 from players at any time during the company's operation for between
- $1 and the twice the face value of the private company (see 
+) Share companies may buy private companies with face values of less than $250 from players at any time during the company's operation for between $1 and the twice the face value of the private company (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Private-Companies"
+nolink "false"
 
 \end_inset
 
@@ -3395,16 +3525,17 @@ A share company with a route (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:General-Route-definition"
+nolink "false"
 
 \end_inset
 
-) from one of its station markers to the Virginia Coalfields (K11), and
- that does not already own a coal token, may purchase a coal token from
- the supply on the Virginia Coalfields (K11) for $120 paid from its treasury
- to the bank at any time during its operations (see 
+) from one of its station markers to the Virginia Coalfields (K11),
+ and that does not already own a coal token,
+ may purchase a coal token from the supply on the Virginia Coalfields (K11) for $120 paid from its treasury to the bank at any time during its operations (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Coal-Markers"
+nolink "false"
 
 \end_inset
 
@@ -3416,6 +3547,7 @@ The next share company in operating order (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:company-operating-order"
+nolink "false"
 
 \end_inset
 
@@ -3423,14 +3555,17 @@ reference "subsec:company-operating-order"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:company-operating-order"
+nolink "false"
 
 \end_inset
 
-), or if it was the last share company in operating order, the Operating
- Round ends (see 
+),
+ or if it was the last share company in operating order,
+ the Operating Round ends (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:game-overview"
+nolink "false"
 
 \end_inset
 
@@ -3457,6 +3592,7 @@ An un-merged public company may place one yellow track tile or
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Track-placement-&-upgrades"
+nolink "false"
 
 \end_inset
 
@@ -3464,6 +3600,7 @@ reference "subsec:Track-placement-&-upgrades"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Upgrading-track"
+nolink "false"
 
 \end_inset
 
@@ -3471,6 +3608,7 @@ reference "subsec:Upgrading-track"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -3478,9 +3616,8 @@ reference "sec:Game-Phases"
 \end_layout
 
 \begin_layout Itemize
-A system may do this twice, but cannot upgrade two track tiles or hexagons
- in the same Operating Round and cannot upgrade a track tile it placed in
- the same Operating Round.
+A system may do this twice,
+ but cannot upgrade two track tiles or hexagons in the same Operating Round and cannot upgrade a track tile it placed in the same Operating Round.
 \end_layout
 
 \begin_layout Itemize
@@ -3492,10 +3629,9 @@ Boston & Maine
 \noun on
 New York New Haven & Hartford
 \noun default
- (NYH), or a system with either may place an additional yellow track tile
- for a cost of $40 paid to the bank from the company treasury in addition
- to any terrain costs, provided that it does not upgrade a track tile in
- the same Operating Round 
+ (NYH),
+ or a system with either may place an additional yellow track tile for a cost of $40 paid to the bank from the company treasury in addition to any terrain costs,
+ provided that it does not upgrade a track tile in the same Operating Round 
 \family roman
 \series medium
 \shape up
@@ -3511,6 +3647,7 @@ New York New Haven & Hartford
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Public-company-particulars"
+nolink "false"
 
 \end_inset
 
@@ -3539,17 +3676,15 @@ New York New Haven & Hartford
 \end_layout
 
 \begin_layout Itemize
-Track placement and terrain costs are paid from the share company treasury
- to the bank.
+Track placement and terrain costs are paid from the share company treasury to the bank.
 \end_layout
 
 \begin_layout Itemize
-Some hexagons are blocked and may not have track placed there until their
- matching private companies have closed or been bought by a share company
- (see 
+Some hexagons are blocked and may not have track placed there until their matching private companies have closed or been bought by a share company (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Private-Companies-Overview"
+nolink "false"
 
 \end_inset
 
@@ -3568,7 +3703,8 @@ name "subsec:Place-station-marker"
 \end_layout
 
 \begin_layout Itemize
-In order to place a station marker, the share company must:
+In order to place a station marker,
+ the share company must:
 \end_layout
 
 \begin_deeper
@@ -3577,6 +3713,7 @@ Have a station marker available to be placed (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Public-Companies"
+nolink "false"
 
 \end_inset
 
@@ -3584,6 +3721,7 @@ reference "tab:Public-Companies"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -3595,22 +3733,20 @@ Pay $100 for the station marker from its treasury to the bank.
 \end_layout
 
 \begin_layout Enumerate
-Place a station marker in an empty city circle that can trace a single continuou
-s line of track to a previously placed station marker of that company:
+Place a station marker in an empty city circle that can trace a single continuous line of track to a previously placed station marker of that company:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Without passing through a city all of whose station-marker spaces are filled
- with other companies' station markers and/or blocking station markers.
+Without passing through a city all of whose station-marker spaces are filled with other companies' station markers and/or blocking station markers.
 \end_layout
 
 \begin_layout Itemize
-Without passing through the Virginia Coalfields (K11) if the company does
- not own a coal marker (see 
+Without passing through the Virginia Coalfields (K11) if the company does not own a coal marker (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Virginia-Coalfields"
+nolink "false"
 
 \end_inset
 
@@ -3622,8 +3758,8 @@ Crossing any hexagon-edge twice.
 \end_layout
 
 \begin_layout Description
-Exception: A station marker may be placed in Scranton (F20) using the power
- of the 
+Exception:
+ A station marker may be placed in Scranton (F20) using the power of the 
 \noun on
 Delaware & Hudson
 \noun default
@@ -3635,6 +3771,7 @@ Cobourg & Peterborough Railway
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Delaware-&-Hudson"
+nolink "false"
 
 \end_inset
 
@@ -3642,6 +3779,7 @@ reference "par:Delaware-&-Hudson"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Cobourg-&-Peterborough"
+nolink "false"
 
 \end_inset
 
@@ -3656,13 +3794,14 @@ A share company cannot place:
 
 \begin_deeper
 \begin_layout Itemize
-More than one station marker, not counting its home station(s), per Operating
- Round.
- A private company special power cannot be used by a share company to place
- a second station marker in an Operating Round (see 
+More than one station marker,
+ not counting its home station(s),
+ per Operating Round.
+ A private company special power cannot be used by a share company to place a second station marker in an Operating Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Saleable-private-companies"
+nolink "false"
 
 \end_inset
 
@@ -3674,9 +3813,8 @@ More than one station marker in the same hexagon.
 \end_layout
 
 \begin_layout Itemize
-A station marker in the last available city circle of a hexagon that is
- also the home station of a share company, if that company has not already
- operated and placed its home station.
+A station marker in the last available city circle of a hexagon that is also the home station of a share company,
+ if that company has not already operated and placed its home station.
 \end_layout
 
 \begin_deeper
@@ -3685,11 +3823,11 @@ A station marker in Buffalo/Dunkirk (E15) until the
 \noun on
  Erie Railway (ERIE)
 \noun default
- has placed its home station on one side or the other of an OO track tile
- in that hexagon (see 
+ has placed its home station on one side or the other of an OO track tile in that hexagon (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Public-companies"
+nolink "false"
 
 \end_inset
 
@@ -3697,6 +3835,7 @@ reference "subsec:Public-companies"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Track-types"
+nolink "false"
 
 \end_inset
 
@@ -3709,6 +3848,7 @@ A station marker in the Virginia Coalfields (K11) (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Map-Explanation"
+nolink "false"
 
 \end_inset
 
@@ -3728,11 +3868,11 @@ name "subsec:Run-train(s)"
 \end_layout
 
 \begin_layout Itemize
-A share company's income or revenue is the sum of the revenues of all the
- trains the company owns during this step (see 
+A share company's income or revenue is the sum of the revenues of all the trains the company owns during this step (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Trains-and-Running-Trains"
+nolink "false"
 
 \end_inset
 
@@ -3741,8 +3881,8 @@ reference "sec:Trains-and-Running-Trains"
 
 \begin_deeper
 \begin_layout Itemize
-If a player indicates a route or routes that produces a higher total revenue
- for the company, the director must use it.
+If a player indicates a route or routes that produces a higher total revenue for the company,
+ the director must use it.
 \end_layout
 
 \end_deeper
@@ -3758,9 +3898,7 @@ name "subsec:Pay-or-withhold"
 \end_layout
 
 \begin_layout Itemize
-The director of a share company decides whether the company's total revenue
- is paid out in dividends to its shareholders or withheld in the company's
- treasury
+The director of a share company decides whether the company's total revenue is paid out in dividends to its shareholders or withheld in the company's treasury
 \end_layout
 
 \begin_layout Itemize
@@ -3769,22 +3907,19 @@ If the revenue is paid out in dividends:
 
 \begin_deeper
 \begin_layout Itemize
-Each player receives as dividends from the bank the percentage of the total
- revenue that corresponds to the total percentage of the company shares
- they own.
+Each player receives as dividends from the bank the percentage of the total revenue that corresponds to the total percentage of the company shares they own.
 \end_layout
 
 \begin_layout Itemize
-Shares in the bank pool pay their fraction of the total revenue as a dividend
- from the bank to the company treasury.
+Shares in the bank pool pay their fraction of the total revenue as a dividend from the bank to the company treasury.
 \end_layout
 
 \begin_layout Itemize
-Shares in the treasury of a system pay their dividend to the system's treasury
- (see 
+Shares in the treasury of a system pay their dividend to the system's treasury (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -3811,6 +3946,7 @@ Paying or withholding dividends affects the company's stock price (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Stock-price-movement"
+nolink "false"
 
 \end_inset
 
@@ -3840,11 +3976,12 @@ name "par:Train-purchasing"
 \end_layout
 
 \begin_layout Itemize
-At the start of the train-buying step, a system may freely arrange its trains
- between its shells (see 
+At the start of the train-buying step,
+ a system may freely arrange its trains between its shells (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -3853,8 +3990,7 @@ reference "subsec:Systems"
 
 \begin_deeper
 \begin_layout Itemize
-Trains cannot be moved between shells after the start of the train-buying
- step.
+Trains cannot be moved between shells after the start of the train-buying step.
 \end_layout
 
 \begin_layout Itemize
@@ -3862,6 +3998,7 @@ A shell cannot contain more trains than the current train limit (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Train-Limit"
+nolink "false"
 
 \end_inset
 
@@ -3870,12 +4007,11 @@ reference "subsec:Train-Limit"
 
 \end_deeper
 \begin_layout Itemize
-A public company or system shell that has not reached its train limit may
- buy trains that would not cause it to exceed the train limit before any
- game phase change caused by the purchase takes effect (see 
+A public company or system shell that has not reached its train limit may buy trains that would not cause it to exceed the train limit before any game phase change caused by the purchase takes effect (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -3883,6 +4019,7 @@ reference "sec:Game-Phases"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Train-Limit"
+nolink "false"
 
 \end_inset
 
@@ -3890,12 +4027,13 @@ reference "subsec:Train-Limit"
 \end_layout
 
 \begin_layout Itemize
-Trains can be bought from the supply for face value, or from another share
- company for any price agreed upon by the directors of both companies (minimum
- $1, also see 
+Trains can be bought from the supply for face value,
+ or from another share company for any price agreed upon by the directors of both companies (minimum $1,
+ also see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Emergency-train-buying"
+nolink "false"
 
 \end_inset
 
@@ -3903,11 +4041,12 @@ reference "subsec:Emergency-train-buying"
 \end_layout
 
 \begin_layout Itemize
-A share company can buy multiple trains, limited by its treasury and the
- train limit (see 
+A share company can buy multiple trains,
+ limited by its treasury and the train limit (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Train-Limit"
+nolink "false"
 
 \end_inset
 
@@ -3915,20 +4054,23 @@ reference "subsec:Train-Limit"
 \end_layout
 
 \begin_layout Itemize
-Trains are available from the supply in colour order: first yellow, then
- green, blue, brown, red, gray and finally purple.
+Trains are available from the supply in colour order:
+ first yellow,
+ then green,
+ blue,
+ brown,
+ red,
+ gray and finally purple.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-All the trains of a given colour must be bought from the supply before the
- trains of the next colour are available.
+All the trains of a given colour must be bought from the supply before the trains of the next colour are available.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-Trains are purchased one at a time with any phase changes occurring before
- the company purchases any more trains in that Operating Round.
+Trains are purchased one at a time with any phase changes occurring before the company purchases any more trains in that Operating Round.
 \end_layout
 
 \begin_layout Itemize
@@ -3936,6 +4078,7 @@ Game phase changes are caused by train purchases of new colours (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -3943,6 +4086,7 @@ reference "tab:Game-Phases"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -3963,6 +4107,7 @@ rust
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -3974,6 +4119,7 @@ Some game phase changes reduce the train limit (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -3982,11 +4128,11 @@ reference "sec:Game-Phases"
 
 \begin_deeper
 \begin_layout Itemize
-Public companies and system shells must immediately discard trains (director's
- choice) in excess of the new train limit from the game (see 
+Public companies and system shells must immediately discard trains (director's choice) in excess of the new train limit from the game (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Train-Limit"
+nolink "false"
 
 \end_inset
 
@@ -3996,11 +4142,11 @@ reference "subsec:Train-Limit"
 \end_deeper
 \end_deeper
 \begin_layout Itemize
-A share company with a route between one of its station markers and another
- revenue center (see 
+A share company with a route between one of its station markers and another revenue center (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:General-Route-definition"
+nolink "false"
 
 \end_inset
 
@@ -4013,6 +4159,7 @@ Systems are not required to have a train in both shells (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Train-Limit"
+nolink "false"
 
 \end_inset
 
@@ -4021,13 +4168,12 @@ reference "subsec:Train-Limit"
 
 \begin_deeper
 \begin_layout Itemize
-If only one of the shells of a system has a train or trains and the company
- has a route between one of its station markers and another revenue center,
- the director may choose to enter Emergency Train Buying for the empty shell
- (see 
+If only one of the shells of a system has a train or trains and the company has a route between one of its station markers and another revenue center,
+ the director may choose to enter Emergency Train Buying for the empty shell (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Emergency-train-buying"
+nolink "false"
 
 \end_inset
 
@@ -4048,11 +4194,11 @@ name "subsec:Emergency-train-buying"
 \end_layout
 
 \begin_layout Itemize
-A share company with a route between one of its station markers and another
- revenue center (see 
+A share company with a route between one of its station markers and another revenue center (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:General-Route-definition"
+nolink "false"
 
 \end_inset
 
@@ -4060,9 +4206,9 @@ reference "subsec:General-Route-definition"
 \end_layout
 
 \begin_layout Itemize
-If the share company does not have enough money in its treasury to buy a
- train, and the company must own a train, then the additional necessary
- funds must be provided by the director of the company:
+If the share company does not have enough money in its treasury to buy a train,
+ and the company must own a train,
+ then the additional necessary funds must be provided by the director of the company:
 \end_layout
 
 \begin_deeper
@@ -4079,6 +4225,7 @@ Money contributed from the director's personal funds.
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -4091,6 +4238,7 @@ Normal share-selling rules apply (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -4099,11 +4247,11 @@ reference "subsec:Selling-shares"
 
 \begin_deeper
 \begin_layout Itemize
-Director control of the currently operating share company may not be transferred
- to another player during Emergency Train Buying (see 
+Director control of the currently operating share company may not be transferred to another player during Emergency Train Buying (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Company-directors"
+nolink "false"
 
 \end_inset
 
@@ -4112,35 +4260,31 @@ reference "subsec:Company-directors"
 
 \end_deeper
 \begin_layout Itemize
-If shares are sold such that director control of a different share company
- transfers to a new director, then director control transfers before any
- trains are bought from it.
+If shares are sold such that director control of a different share company transfers to a new director,
+ then director control transfers before any trains are bought from it.
 \end_layout
 
 \begin_layout Itemize
-The director of the share company cannot contribute more money than is required
- to buy the selected train and cannot sell additional shares once enough
- money has been raised to buy the selected train.
+The director of the share company cannot contribute more money than is required to buy the selected train and cannot sell additional shares once enough money has been raised to buy the selected train.
 \end_layout
 
 \end_deeper
 \end_deeper
 \begin_layout Itemize
-If the share company is still unable to buy a train from the bank after
- the director has contributed all possible funds and sold all shares that
- can be legally sold (see 
+If the share company is still unable to buy a train from the bank after the director has contributed all possible funds and sold all shares that can be legally sold (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
-) and no other share company is willing to sell one of its trains to the
- company for an agreeable price, then the player is declared bankrupt and
- the game is immediately ended (see 
+) and no other share company is willing to sell one of its trains to the company for an agreeable price,
+ then the player is declared bankrupt and the game is immediately ended (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Game-end-criteria"
+nolink "false"
 
 \end_inset
 
@@ -4148,13 +4292,11 @@ reference "subsec:Game-end-criteria"
 \end_layout
 
 \begin_layout Itemize
-A train bought from another share company with director's contributions
- cannot be bought for more than face value.
+A train bought from another share company with director's contributions cannot be bought for more than face value.
 \end_layout
 
 \begin_layout Itemize
-A share company that buys a train with a director's contribution necessarily
- ends its operations with no money in its treasury.
+A share company that buys a train with a director's contribution necessarily ends its operations with no money in its treasury.
 \end_layout
 
 \begin_layout Itemize
@@ -4203,13 +4345,16 @@ If a player bankrupts (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Emergency-train-buying"
+nolink "false"
 
 \end_inset
 
-), the game ends immediately and scores are calculated (see 
+),
+ the game ends immediately and scores are calculated (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Scoring"
+nolink "false"
 
 \end_inset
 
@@ -4222,11 +4367,12 @@ If a stock price reaches $500 per share:
 
 \begin_deeper
 \begin_layout Itemize
-At the end of a Stock Round because it was fully held by players, the game
- ends immediately and scores are calculated (see 
+At the end of a Stock Round because it was fully held by players,
+ the game ends immediately and scores are calculated (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Scoring"
+nolink "false"
 
 \end_inset
 
@@ -4234,11 +4380,12 @@ reference "subsec:Scoring"
 \end_layout
 
 \begin_layout Itemize
-By paying a dividend during an Operating Round and having the stock price
- move to $500, the game ends at the end of that Operating Round (see 
+By paying a dividend during an Operating Round and having the stock price move to $500,
+ the game ends at the end of that Operating Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Stock-price-movement"
+nolink "false"
 
 \end_inset
 
@@ -4246,6 +4393,7 @@ reference "subsec:Stock-price-movement"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Scoring"
+nolink "false"
 
 \end_inset
 
@@ -4258,6 +4406,7 @@ After the first complete set of Operating Rounds in purple phase (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -4265,6 +4414,7 @@ reference "sec:Game-Phases"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Scoring"
+nolink "false"
 
 \end_inset
 
@@ -4283,7 +4433,8 @@ name "subsec:Scoring"
 \end_layout
 
 \begin_layout Itemize
-A player’s score is their net worth: 
+A player’s score is their net worth:
+ 
 \end_layout
 
 \begin_deeper
@@ -4310,10 +4461,12 @@ If a share company was not parred (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
-), then its shares have no value.
+),
+ then its shares have no value.
 \end_layout
 
 \end_deeper
@@ -4342,16 +4495,18 @@ name "part:Acknowledgments"
 \end_layout
 
 \begin_layout Standard
-The designer would like to thank Francis Tresham for the design and development
- of the wonderful field of 18xx games; Daniel Barnes, Roel van der Hoorn,
- Brian Joughin, Bruce Murphy and Shelby Noonan for their bounteous supply
- of inspiration, notions, complaints and sounding board in equal measures.
- In particular Daniel Barnes prompted key aspects of the train roster and
- got me to re-focus on aspects I had the most difficulty with as a player,
- Bruce Murphy made key suggestions around the system formation rules, Roel
- prompted the key inspirations that drove player capitalisation amounts
- and the $250 private companies, Shelby Noonan helped with the tile roster
- and many map details & balances, and Brian Joughin helped with the rules.
+The designer would like to thank Francis Tresham for the design and development of the wonderful field of 18xx games;
+ Daniel Barnes,
+ Roel van der Hoorn,
+ Brian Joughin,
+ Bruce Murphy and Shelby Noonan for their bounteous supply of inspiration,
+ notions,
+ complaints and sounding board in equal measures.
+ In particular Daniel Barnes prompted key aspects of the train roster and got me to re-focus on aspects I had the most difficulty with as a player,
+ Bruce Murphy made key suggestions around the system formation rules,
+ Roel prompted the key inspirations that drove player capitalisation amounts and the $250 private companies,
+ Shelby Noonan helped with the tile roster and many map details & balances,
+ and Brian Joughin helped with the rules.
  Additional thanks go to the many other play-testers too numerous to list.
  I have been honoured to design games for and with such wonderful people.
 \end_layout
@@ -4385,11 +4540,11 @@ Players may discuss and negotiate binding agreements on:
 
 \begin_deeper
 \begin_layout Itemize
-Share companies purchasing private companies owned by a different player
- (see 
+Share companies purchasing private companies owned by a different player (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Operating-round-General"
+nolink "false"
 
 \end_inset
 
@@ -4401,6 +4556,7 @@ Train purchases between share companies with different directors (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buy-train(s)"
+nolink "false"
 
 \end_inset
 
@@ -4417,8 +4573,8 @@ with each other.
 
 \end_deeper
 \begin_layout Itemize
-All other discussion or negotiation of agreements is disallowed, including
- but not limited to:
+All other discussion or negotiation of agreements is disallowed,
+ including but not limited to:
 \end_layout
 
 \begin_deeper
@@ -4427,6 +4583,7 @@ Parring or floating companies (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
@@ -4438,6 +4595,7 @@ Stock buys or sales (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -4445,6 +4603,7 @@ reference "subsec:Selling-shares"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buying-shares"
+nolink "false"
 
 \end_inset
 
@@ -4456,6 +4615,7 @@ Track placement or upgrades (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Track-placement-&-upgrades"
+nolink "false"
 
 \end_inset
 
@@ -4467,6 +4627,7 @@ Station marker placement (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buying-shares"
+nolink "false"
 
 \end_inset
 
@@ -4475,15 +4636,14 @@ reference "subsec:Buying-shares"
 
 \end_deeper
 \begin_layout Itemize
-Any offers, suggestions, negotiations or other game discussions must conform
- to the above limits and must be fully communicated to all players when
- they occur.
+Any offers,
+ suggestions,
+ negotiations or other game discussions must conform to the above limits and must be fully communicated to all players when they occur.
  
 \end_layout
 
 \begin_layout Itemize
-Any agreements or understandings among players must be disclosed to all
- players.
+Any agreements or understandings among players must be disclosed to all players.
 \end_layout
 
 \begin_layout Section
@@ -4503,13 +4663,14 @@ The map consists of hexagons of various types:
 
 \begin_deeper
 \begin_layout Description
-Cities: City hexagons contain large circles along with the name(s) of the
- cities.
+Cities:
+ City hexagons contain large circles along with the name(s) of the cities.
 \end_layout
 
 \begin_layout Description
-Towns: Town hexagons contain one or two small black circles marking the
- towns for hexagons without track, or cross-bars on pre-built track.
+Towns:
+ Town hexagons contain one or two small black circles marking the towns for hexagons without track,
+ or cross-bars on pre-built track.
 \end_layout
 
 \begin_layout Description
@@ -4517,12 +4678,13 @@ Virginia
 \begin_inset space ~
 \end_inset
 
-Coalfields: The Virginia Coalfields are represented by the gray hexagon
- at K11.
+Coalfields:
+ The Virginia Coalfields are represented by the gray hexagon at K11.
  A station marker cannot be placed in the Virginia Coalfields (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Place-station-marker"
+nolink "false"
 
 \end_inset
 
@@ -4538,13 +4700,13 @@ Coalfields
 \begin_inset space ~
 \end_inset
 
-Tunnel: The Virginia Coalfields Tunnel is represented by the hexagon at
- K13.
- Only a #4 yellow town tile may be placed on the Virginia Coalfields Tunnel
- (K13) (see 
+Tunnel:
+ The Virginia Coalfields Tunnel is represented by the hexagon at K13.
+ Only a #4 yellow town tile may be placed on the Virginia Coalfields Tunnel (K13) (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Virginia-Coalfields-Tunnel"
+nolink "false"
 
 \end_inset
 
@@ -4557,12 +4719,13 @@ Yellow
 \begin_inset space ~
 \end_inset
 
-hexagons: Yellow hexagons represent yellow pre-built track on the map.
- They can be upgraded using green track tiles in green phase or later (see
- 
+hexagons:
+ Yellow hexagons represent yellow pre-built track on the map.
+ They can be upgraded using green track tiles in green phase or later (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -4574,10 +4737,10 @@ Gray
 \begin_inset space ~
 \end_inset
 
-hexagons: Gray hexagons contain pre-built track that may not be altered
- nor upgraded.
- Track tiles cannot be placed on gray hexagons, nor adjacent to them such
- that a line of track runs into a blank gray hexagon-edge.
+hexagons:
+ Gray hexagons contain pre-built track that may not be altered nor upgraded.
+ Track tiles cannot be placed on gray hexagons,
+ nor adjacent to them such that a line of track runs into a blank gray hexagon-edge.
 \end_layout
 
 \begin_layout Description
@@ -4589,13 +4752,11 @@ off-board
 \begin_inset space ~
 \end_inset
 
-locations: Red hexagons represent connections to areas not shown on the
- map.
+locations:
+ Red hexagons represent connections to areas not shown on the map.
  Black triangles mark separate track connections to those remote locations.
- Track tiles may be placed adjacent to them so that the lines of track connect
- to the black triangles leading to the remote connections.
- Track tiles cannot be placed adjacent to an off-board hexagon such that
- a line of track runs into a blank red hexagon-edge.
+ Track tiles may be placed adjacent to them so that the lines of track connect to the black triangles leading to the remote connections.
+ Track tiles cannot be placed adjacent to an off-board hexagon such that a line of track runs into a blank red hexagon-edge.
 \end_layout
 
 \begin_layout Description
@@ -4603,22 +4764,22 @@ Rural
 \begin_inset space ~
 \end_inset
 
-hexagons: All other hexagons are rural.
+hexagons:
+ All other hexagons are rural.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-Terrain is marked with a wavy line (river) or triangle (mountains) along
- with the terrain cost for building track on those hexagons.
+Terrain is marked with a wavy line (river) or triangle (mountains) along with the terrain cost for building track on those hexagons.
 \end_layout
 
 \begin_layout Itemize
-Revenue centers are marked with their revenue as a number in a small white
- circle, or as a series of numbers matching the game phases (yellow/brown)
- at which they start applying (see 
+Revenue centers are marked with their revenue as a number in a small white circle,
+ or as a series of numbers matching the game phases (yellow/brown) at which they start applying (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -4626,6 +4787,7 @@ reference "tab:Game-Phases"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Run-train(s)"
+nolink "false"
 
 \end_inset
 
@@ -4633,11 +4795,12 @@ reference "subsec:Run-train(s)"
 \end_layout
 
 \begin_layout Itemize
-Some hexagons are marked with a barbell, denoting that they are blocked
- by a matching private company (see  
+Some hexagons are marked with a barbell,
+ denoting that they are blocked by a matching private company (see  
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Private-Companies"
+nolink "false"
 
 \end_inset
 
@@ -4645,11 +4808,11 @@ reference "subsec:Private-Companies"
 \end_layout
 
 \begin_layout Itemize
-Some hexagon edges are blocked by blue barriers and track tiles cannot be
- placed such that a line of track connects to those edges (see 
+Some hexagon edges are blocked by blue barriers and track tiles cannot be placed such that a line of track connects to those edges (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:track-placement-Overview"
+nolink "false"
 
 \end_inset
 
@@ -4657,16 +4820,15 @@ reference "par:track-placement-Overview"
 \end_layout
 
 \begin_layout Itemize
-The Canada off-board is a single revenue center comprised of two hexagons
- A13 & A15.
+The Canada off-board is a single revenue center comprised of two hexagons A13 & A15.
 \end_layout
 
 \begin_layout Itemize
-The Virginia Coalfields (K11) has special rules for track placement and
- running trains (see 
+The Virginia Coalfields (K11) has special rules for track placement and running trains (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Track-placement-&-upgrades"
+nolink "false"
 
 \end_inset
 
@@ -4674,6 +4836,7 @@ reference "subsec:Track-placement-&-upgrades"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:General-Route-definition"
+nolink "false"
 
 \end_inset
 
@@ -4681,11 +4844,11 @@ reference "subsec:General-Route-definition"
 \end_layout
 
 \begin_layout Itemize
-The Virginia Coalfields Tunnel (K13) has special rules for track placement
- (see 
+The Virginia Coalfields Tunnel (K13) has special rules for track placement (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Track-placement-&-upgrades"
+nolink "false"
 
 \end_inset
 
@@ -4693,8 +4856,7 @@ reference "subsec:Track-placement-&-upgrades"
 \end_layout
 
 \begin_layout Itemize
-A small gap in some printings of the track line in E13 is the result of
- a software bug and is unintentional.
+A small gap in some printings of the track line in E13 is the result of a software bug and is unintentional.
  The track in that hex connects D12 to Hamilton/Toronto (D14).
 \end_layout
 
@@ -4708,8 +4870,9 @@ Revenue
 \begin_inset space ~
 \end_inset
 
-center A location on a hexagon or track tile such as a city, town, coalfield
- or off-board that has an income or revenue value.
+center A location on a hexagon or track tile such as a city,
+ town,
+ coalfield or off-board that has an income or revenue value.
 \end_layout
 
 \begin_layout Description
@@ -4721,14 +4884,15 @@ of
 \begin_inset space ~
 \end_inset
 
-track A continuous track-connection between a hexagon edge and a revenue
- center, or between a specific pair of hexagon edges on the same or different
- hexagons.
+track A continuous track-connection between a hexagon edge and a revenue center,
+ or between a specific pair of hexagon edges on the same or different hexagons.
 \end_layout
 
 \end_deeper
 \begin_layout Standard
 \begin_inset Float figure
+placement document
+alignment document
 wide true
 sideways false
 status open
@@ -4738,9 +4902,9 @@ status open
 	filename 1828-Map.png
 	lyxscale 20
 	width 6.75in
-	height 8.5in
 	keepAspectRatio
 	rotateOrigin centerTop
+	special height=8.5in
 
 \end_inset
 
@@ -4803,12 +4967,13 @@ A large body of pale-background stock price boxes with no special rules.
 \end_layout
 
 \begin_layout Enumerate
-A diagonal line of yellow, green, blue and brown stock price boxes that
- mark possible par prices for newly public companies in those or later game
- phases (see 
+A diagonal line of yellow,
+ green,
+ blue and brown stock price boxes that mark possible par prices for newly public companies in those or later game phases (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
@@ -4816,6 +4981,7 @@ reference "subsec:Starting-or-floating"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -4828,6 +4994,7 @@ A stock price of $500 with a red background.
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Game-end-criteria"
+nolink "false"
 
 \end_inset
 
@@ -4836,17 +5003,16 @@ reference "subsec:Game-end-criteria"
 
 \begin_layout Enumerate
 A gray area toward the lower left.
- Share companies with stock prices in the gray region are subject to additional
- rules:
+ Share companies with stock prices in the gray region are subject to additional rules:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Players may buy shares of those companies even if they already own 60% or
- more of them (see 
+Players may buy shares of those companies even if they already own 60% or more of them (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buying-shares"
+nolink "false"
 
 \end_inset
 
@@ -4854,11 +5020,11 @@ reference "subsec:Buying-shares"
 \end_layout
 
 \begin_layout Itemize
-The director of that company may buy its shares from the IPO and/or bank
- pool two at a time (see 
+The director of that company may buy its shares from the IPO and/or bank pool two at a time (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buying-shares"
+nolink "false"
 
 \end_inset
 
@@ -4866,11 +5032,11 @@ reference "subsec:Buying-shares"
 \end_layout
 
 \begin_layout Itemize
-The stock price marker may move differently at the end of Stock Rounds (see
- 
+The stock price marker may move differently at the end of Stock Rounds (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Stock-price-movement"
+nolink "false"
 
 \end_inset
 
@@ -4880,16 +5046,16 @@ reference "subsec:Stock-price-movement"
 \end_deeper
 \end_deeper
 \begin_layout Itemize
-Share companies have a stock price that is tracked on the Stock Market with
- a stock price marker.
+Share companies have a stock price that is tracked on the Stock Market with a stock price marker.
 \end_layout
 
 \begin_layout Itemize
-When a share company is parred, its stock price marker is placed on the
- matching location on the Stock Market (see 
+When a share company is parred,
+ its stock price marker is placed on the matching location on the Stock Market (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
@@ -4901,6 +5067,7 @@ Share company stock price markers move in well-defined ways (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Stock-price-movement"
+nolink "false"
 
 \end_inset
 
@@ -4909,6 +5076,8 @@ reference "subsec:Stock-price-movement"
 
 \begin_layout Standard
 \begin_inset Float figure
+placement document
+alignment document
 wide true
 sideways false
 status open
@@ -4918,8 +5087,8 @@ status open
 	filename 1828-Market.png
 	lyxscale 50
 	width 7in
-	height 8.5in
 	keepAspectRatio
+	special height=8.5in
 
 \end_inset
 
@@ -4962,38 +5131,45 @@ name "subsec:Stock-price-movement"
 \end_layout
 
 \begin_layout Itemize
-The current stock price of a share company's shares is recorded on the Stock
- Market with a stock price marker.
+The current stock price of a share company's shares is recorded on the Stock Market with a stock price marker.
 \end_layout
 
 \begin_layout Itemize
-Stock price markers can move in four directions: up, down, left and right.
+Stock price markers can move in four directions:
+ up,
+ down,
+ left and right.
  If a stock price marker is to be moved:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Up when it is at the top of a column, then it is moved right instead.
+Up when it is at the top of a column,
+ then it is moved right instead.
 \end_layout
 
 \begin_layout Itemize
-Down when it is at the bottom of a column, then it isn't moved.
+Down when it is at the bottom of a column,
+ then it isn't moved.
 \end_layout
 
 \begin_layout Itemize
-Left when it is at the left end of a row, then it is moved down instead.
+Left when it is at the left end of a row,
+ then it is moved down instead.
 \end_layout
 
 \begin_layout Itemize
-Right when it is at the right end of a row, then it is moved up instead.
+Right when it is at the right end of a row,
+ then it is moved up instead.
 \end_layout
 
 \begin_layout Itemize
-Up or right when it is in the top right ($500) corner, then it isn't moved
- and the game will end (see 
+Up or right when it is in the top right ($500) corner,
+ then it isn't moved and the game will end (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-End"
+nolink "false"
 
 \end_inset
 
@@ -5001,21 +5177,23 @@ reference "sec:Game-End"
 \end_layout
 
 \begin_layout Itemize
-Down or left when it is in a bottom left corner, then it isn't moved.
+Down or left when it is in a bottom left corner,
+ then it isn't moved.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-When a stock price marker is moved, it is placed under any stock price markers
- already present in the new location.
+When a stock price marker is moved,
+ it is placed under any stock price markers already present in the new location.
 \end_layout
 
 \begin_layout Itemize
-If a stock price marker reaches the top right corner of the Stock Market
- ($500), then the game will end (see 
+If a stock price marker reaches the top right corner of the Stock Market ($500),
+ then the game will end (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-End"
+nolink "false"
 
 \end_inset
 
@@ -5023,11 +5201,12 @@ reference "sec:Game-End"
 \end_layout
 
 \begin_layout Itemize
-For each 10% share sold by a player, the stock price marker is moved down
- one row (see 
+For each 10% share sold by a player,
+ the stock price marker is moved down one row (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -5035,25 +5214,24 @@ reference "subsec:Selling-shares"
 \end_layout
 
 \begin_layout Itemize
-If a floated share company pays a non-zero dividend during an Operating
- Round, then its stock price marker is moved one column to the right.
+If a floated share company pays a non-zero dividend during an Operating Round,
+ then its stock price marker is moved one column to the right.
  
 \end_layout
 
 \begin_layout Itemize
-If a floated share company does not pay a dividend or it withholds its dividend
- during an Operating Round, then its stock price marker is moved one column
- to the left.
+If a floated share company does not pay a dividend or it withholds its dividend during an Operating Round,
+ then its stock price marker is moved one column to the left.
  
 \end_layout
 
 \begin_layout Itemize
-At the end of a Stock Round, the stock price markers of floated share companies
- that have no shares left in both the IPO and Bank Pool are moved up one
- row on the stock market (see 
+At the end of a Stock Round,
+ the stock price markers of floated share companies that have no shares left in both the IPO and Bank Pool are moved up one row on the stock market (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:company-operating-order"
+nolink "false"
 
 \end_inset
 
@@ -5063,25 +5241,21 @@ reference "subsec:company-operating-order"
 
 \begin_deeper
 \begin_layout Itemize
-If the director owns at least 80% of the share company then the stock price
- marker is moved up one more row.
+If the director owns at least 80% of the share company then the stock price marker is moved up one more row.
 \end_layout
 
 \begin_layout Itemize
-If the stock price marker was in the gray area of the Stock Market at the
- start of its movements then the stock price marker is moved up one more
- row.
+If the stock price marker was in the gray area of the Stock Market at the start of its movements then the stock price marker is moved up one more row.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-If shares of multiple companies are sold at the same time, the seller must
- decide the order in which they are sold and thus the order in which their
- stock price markers are moved and potentially the order in which they will
- later operate (see 
+If shares of multiple companies are sold at the same time,
+ the seller must decide the order in which they are sold and thus the order in which their stock price markers are moved and potentially the order in which they will later operate (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -5089,6 +5263,7 @@ reference "subsec:Selling-shares"
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "subsec:company-operating-order"
+nolink "false"
 
 \end_inset
 
@@ -5111,10 +5286,12 @@ Company overview
 \end_layout
 
 \begin_layout Itemize
-There are two types of companies: private companies (see 
+There are two types of companies:
+ private companies (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Private-Companies"
+nolink "false"
 
 \end_inset
 
@@ -5126,6 +5303,7 @@ Share companies can be public companies (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Public-companies"
+nolink "false"
 
 \end_inset
 
@@ -5133,6 +5311,7 @@ reference "subsec:Public-companies"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Merging-companies-into"
+nolink "false"
 
 \end_inset
 
@@ -5140,6 +5319,7 @@ reference "subsec:Merging-companies-into"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -5169,11 +5349,11 @@ name "subsec:Private-Companies-Overview"
 \end_layout
 
 \begin_layout Itemize
-Private companies pay their revenue from the bank to their owners (a player
- or a share company) at the start of each Operating Round (see 
+Private companies pay their revenue from the bank to their owners (a player or a share company) at the start of each Operating Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Operating-round-General"
+nolink "false"
 
 \end_inset
 
@@ -5195,15 +5375,16 @@ operate
 
 \begin_deeper
 \begin_layout Description
-Exception: The
+Exception:
+ The
 \noun on
  Cobourg & Peterborough Railway
 \noun default
- private company lays track and its revenue is defined by a train-route
- from the tile placed when it operates (see 
+ private company lays track and its revenue is defined by a train-route from the tile placed when it operates (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Cobourg-&-Peterborough"
+nolink "false"
 
 \end_inset
 
@@ -5212,12 +5393,12 @@ reference "par:Cobourg-&-Peterborough"
 
 \end_deeper
 \begin_layout Itemize
-All remaining private companies close at the start of red phase and are
- discarded from the game.
+All remaining private companies close at the start of red phase and are discarded from the game.
  Some private companies may close earlier in the game (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Private-Companies"
+nolink "false"
 
 \end_inset
 
@@ -5225,11 +5406,12 @@ reference "subsec:Private-Companies"
 \end_layout
 
 \begin_layout Itemize
-In green phase or later, share companies may purchase saleable private companies
- from players (see 
+In green phase or later,
+ share companies may purchase saleable private companies from players (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Operating-round-actions"
+nolink "false"
 
 \end_inset
 
@@ -5237,6 +5419,7 @@ reference "subsec:Operating-round-actions"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Saleable-private-companies"
+nolink "false"
 
 \end_inset
 
@@ -5245,36 +5428,31 @@ reference "subsec:Saleable-private-companies"
 
 \begin_deeper
 \begin_layout Itemize
-Both the director of the buying company and the owner of the private company
- must agree to the purchase.
+Both the director of the buying company and the owner of the private company must agree to the purchase.
 \end_layout
 
 \begin_layout Itemize
-The purchase price may range from $1 to double the private company's face
- value and is paid from the buying company's treasury to the selling player.
+The purchase price may range from $1 to double the private company's face value and is paid from the buying company's treasury to the selling player.
 \end_layout
 
 \begin_layout Itemize
-Purchased private companies are moved to their owning company's charter
- and future revenues from the private company will be paid to the owning
- company's treasury.
+Purchased private companies are moved to their owning company's charter and future revenues from the private company will be paid to the owning company's treasury.
 \end_layout
 
 \begin_layout Itemize
-The owning company may use the special power of the private company, if
- any, when the owning company is operating from the point of purchase onward
- and as long as the private company has not closed.
- Some private company powers can only be used during certain steps of their
- owning company's operations.
+The owning company may use the special power of the private company,
+ if any,
+ when the owning company is operating from the point of purchase onward and as long as the private company has not closed.
+ Some private company powers can only be used during certain steps of their owning company's operations.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-Private companies with $250 face values cannot be bought by share companies
- (see 
+Private companies with $250 face values cannot be bought by share companies (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Unsaleable-private-companies"
+nolink "false"
 
 \end_inset
 
@@ -5283,9 +5461,7 @@ reference "par:Unsaleable-private-companies"
 
 \begin_layout Itemize
 The saleable private companies block specific hexagons on the map.
- Track tiles cannot be built or upgraded at those hexagons by any private
- or share company until the matching private company has been purchased
- by a share company or closed.
+ Track tiles cannot be built or upgraded at those hexagons by any private or share company until the matching private company has been purchased by a share company or closed.
 \end_layout
 
 \begin_deeper
@@ -5384,27 +5560,33 @@ Face
 \begin_inset space ~
 \end_inset
 
-value: $20
+value:
+ $20
 \end_layout
 
 \begin_layout Description
-Revenue: $5
+Revenue:
+ $5
 \end_layout
 
 \begin_layout Description
-Blocks: G19
+Blocks:
+ G19
 \end_layout
 
 \begin_layout Description
-Closes: At the start of red phase.
+Closes:
+ At the start of red phase.
 \end_layout
 
 \begin_layout Description
-Power: None.
+Power:
+ None.
 \end_layout
 
 \begin_layout Description
-Use: N/A.
+Use:
+ N/A.
 \end_layout
 
 \begin_layout Paragraph
@@ -5425,27 +5607,33 @@ Face
 \begin_inset space ~
 \end_inset
 
-value: $20
+value:
+ $20
 \end_layout
 
 \begin_layout Description
-Revenue: $5 / $10 (when owned by a share company)
+Revenue:
+ $5 / $10 (when owned by a share company)
 \end_layout
 
 \begin_layout Description
-Blocks: D10
+Blocks:
+ D10
 \end_layout
 
 \begin_layout Description
-Closes: At the start of red phase.
+Closes:
+ At the start of red phase.
 \end_layout
 
 \begin_layout Description
-Power: None.
+Power:
+ None.
 \end_layout
 
 \begin_layout Description
-Use: N/A.
+Use:
+ N/A.
 \end_layout
 
 \begin_layout Paragraph
@@ -5467,35 +5655,39 @@ Face
 \begin_inset space ~
 \end_inset
 
-value: $40
+value:
+ $40
 \end_layout
 
 \begin_layout Description
-Revenue: $10
+Revenue:
+ $10
 \end_layout
 
 \begin_layout Description
-Blocks: B24
+Blocks:
+ B24
 \end_layout
 
 \begin_layout Description
-Closes: At the start of red phase
+Closes:
+ At the start of red phase
 \noun on
 .
  
 \end_layout
 
 \begin_layout Description
-Power: The owning company may place a yellow track tile in B24 for free
- at any time in its operations.
+Power:
+ The owning company may place a yellow track tile in B24 for free at any time in its operations.
  This does not count as part of the owning company's track lay.
- The track tile at Burlington (B24) does not need to connect to or be part
- of one of the owning share company's routes.
+ The track tile at Burlington (B24) does not need to connect to or be part of one of the owning share company's routes.
  
 \end_layout
 
 \begin_layout Description
-Use: The power may be used at any time during the owning company's operation.
+Use:
+ The power may be used at any time during the owning company's operation.
 \end_layout
 
 \begin_layout Paragraph
@@ -5516,27 +5708,31 @@ Face
 \begin_inset space ~
 \end_inset
 
-value: $80
+value:
+ $80
 \end_layout
 
 \begin_layout Description
-Revenue: $15
+Revenue:
+ $15
 \end_layout
 
 \begin_layout Description
-Blocks: Scranton (F20)
+Blocks:
+ Scranton (F20)
 \end_layout
 
 \begin_layout Description
-Closes: At the start of red phase
+Closes:
+ At the start of red phase
 \noun on
 .
 \end_layout
 
 \begin_layout Description
-Power: The owning company may pay a fee of $120 to the bank, place or upgrade
- a track tile in Scranton (F20) and optionally also place a station marker
- in Scranton (F20) without additional cost.
+Power:
+ The owning company may pay a fee of $120 to the bank,
+ place or upgrade a track tile in Scranton (F20) and optionally also place a station marker in Scranton (F20) without additional cost.
 \begin_inset Newline newline
 \end_inset
 
@@ -5544,32 +5740,32 @@ Power: The owning company may pay a fee of $120 to the bank, place or upgrade
 \begin_inset Newline newline
 \end_inset
 
-This counts as a yellow track tile lay or upgrade respectively for the share
- company's normal track build (see 
+This counts as a yellow track tile lay or upgrade respectively for the share company's normal track build (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Build-track"
+nolink "false"
 
 \end_inset
 
 ).
- If a station marker was placed in Scranton, it counts as the company's
- station marker placement for that Operating Round (see 
+ If a station marker was placed in Scranton,
+ it counts as the company's station marker placement for that Operating Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Place-station-marker"
+nolink "false"
 
 \end_inset
 
 ).
- The track tile at Scranton (F20) does not need to connect to or be part
- of one of the owning share company's routes.
+ The track tile at Scranton (F20) does not need to connect to or be part of one of the owning share company's routes.
  
 \end_layout
 
 \begin_layout Description
-Use: The power may be used in the track building and station placement steps
- of the owning share company's operations.
+Use:
+ The power may be used in the track building and station placement steps of the owning share company's operations.
 \end_layout
 
 \begin_layout Paragraph
@@ -5590,30 +5786,36 @@ Face
 \begin_inset space ~
 \end_inset
 
-value: $80
+value:
+ $80
 \end_layout
 
 \begin_layout Description
-Revenue: $Variable / $15 (when owned by a share company)
+Revenue:
+ $Variable / $15 (when owned by a share company)
 \end_layout
 
 \begin_layout Description
-Blocks: C15 and reserves a station location at C15
+Blocks:
+ C15 and reserves a station location at C15
 \end_layout
 
 \begin_layout Description
-Closes: At the start of red phase
+Closes:
+ At the start of red phase
 \noun on
 .
 \end_layout
 
 \begin_layout Description
-Power: The owning player may place a yellow track tile, or (
+Power:
+ The owning player may place a yellow track tile,
+ or (
 \emph on
 green phase or later
 \emph default
-) may upgrade a track tile or map hexagon on a route connected to Peterborough
- (C15), or Peterborough (C15) itself.
+) may upgrade a track tile or map hexagon on a route connected to Peterborough (C15),
+ or Peterborough (C15) itself.
  Any terrain costs must be paid by and from the 
 \noun on
 Cobourg & Peterborough Railway
@@ -5627,14 +5829,12 @@ Cobourg & Peterborough Railway
 \begin_inset Newline newline
 \end_inset
 
-Player revenue is the owning player's choice of half of a 2-train route
- (two revenue centers) that includes the placed tile and any revenue center
- on it.
- The placed track tile may be between the two revenue centers that form
- the route or off one end (see 
+Player revenue is the owning player's choice of half of a 2-train route (two revenue centers) that includes the placed tile and any revenue center on it.
+ The placed track tile may be between the two revenue centers that form the route or off one end (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:General-Route-definition"
+nolink "false"
 
 \end_inset
 
@@ -5649,8 +5849,8 @@ Cobourg & Peterborough Railway's
 Cobourg & Peterborough Railway's
 \noun default
  charter as a treasury.
- If the player does not place or upgrade a track tile or there is only one
- revenue center on the route from the placed track tile, then the 
+ If the player does not place or upgrade a track tile or there is only one revenue center on the route from the placed track tile,
+ then the 
 \noun on
 Cobourg & Peterborough Railway
 \noun default
@@ -5689,11 +5889,11 @@ Cobourg & Peterborough Railway's
 
 \begin_deeper
 \begin_layout Itemize
-The share company cannot have already placed a station marker in that Operating
- Round (see 
+The share company cannot have already placed a station marker in that Operating Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Place-station-marker"
+nolink "false"
 
 \end_inset
 
@@ -5714,21 +5914,22 @@ If the
 \noun on
 Cobourg & Peterborough Railway
 \noun default
- closes before it is purchased by a share company, then the 
+ closes before it is purchased by a share company,
+ then the 
 \noun on
 Cobourg & Peterborough Railway
 \noun default
-'s treasury is discarded to the bank and its station marker in Peterborough
- (C15) is replaced with a blocking station marker.
+'s treasury is discarded to the bank and its station marker in Peterborough (C15) is replaced with a blocking station marker.
 \end_layout
 
 \end_deeper
 \begin_layout Description
-Use: The power is used by the owning player during the private revenue step
- of Operating Rounds (see 
+Use:
+ The power is used by the owning player during the private revenue step of Operating Rounds (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Operating-round-General"
+nolink "false"
 
 \end_inset
 
@@ -5753,39 +5954,47 @@ Face
 \begin_inset space ~
 \end_inset
 
-value: $120
+value:
+ $120
 \end_layout
 
 \begin_layout Description
-Revenue: $20
+Revenue:
+ $20
 \end_layout
 
 \begin_layout Description
-Blocks: D22
+Blocks:
+ D22
 \end_layout
 
 \begin_layout Description
-Closes: When the power is used or at the start of red phase
+Closes:
+ When the power is used or at the start of red phase
 \noun on
 .
 \end_layout
 
 \begin_layout Description
-Power: As the owning player's 
+Power:
+ As the owning player's 
 \noun on
 Stock Round 
 \noun default
-action in yellow phase or later, or at any time during an Operating Round,
+action in yellow phase or later,
+ or at any time during an Operating Round,
  may be exchanged for any 10% share certificate from the IPO or bank pool,
- or for 10% (half) of a director's certificate (the purchaser must pay for
- the other 10% and par the company in the normal manner, see 
+ or for 10% (half) of a director's certificate (the purchaser must pay for the other 10% and par the company in the normal manner,
+ see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
-), if one is available.
+),
+ if one is available.
  The 
 \noun on
 Mohawk & Hudson Railroad
@@ -5794,26 +6003,25 @@ Mohawk & Hudson Railroad
 \end_layout
 
 \begin_layout Description
-Use: The power is used as the owning player's action during a Stock Round
- or any time during an Operating Round.
+Use:
+ The power is used as the owning player's action during a Stock Round or any time during an Operating Round.
 \end_layout
 
 \begin_layout Description
-Note: If the 
+Note:
+ If the 
 \noun on
 Mohawk & Hudson Railroad
 \noun default
- power is used to float a not-yet-floated public company or system during
- an Operating Round (see 
+ power is used to float a not-yet-floated public company or system during an Operating Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
-) then the newly floated company will operate in the normal manner and order
- in that Operating Round if no other share companies have operated in that
- Operating Round and otherwise will operate in the next Operating Round.
+) then the newly floated company will operate in the normal manner and order in that Operating Round if no other share companies have operated in that Operating Round and otherwise will operate in the next Operating Round.
 \begin_inset Newline newline
 \end_inset
 
@@ -5825,9 +6033,7 @@ Exchanging the
 \noun on
 Mohawk & Hudson Railroad
 \noun default
- private company for a 10% share of a company is not considered a purchase
- and as such is not subject to the 60% limit or the limitation of not having
- sold that company in that Stock Round.
+ private company for a 10% share of a company is not considered a purchase and as such is not subject to the 60% limit or the limitation of not having sold that company in that Stock Round.
 \end_layout
 
 \begin_layout Paragraph
@@ -5848,43 +6054,47 @@ Face
 \begin_inset space ~
 \end_inset
 
-value: $120
+value:
+ $120
 \end_layout
 
 \begin_layout Description
-Revenue: $20
+Revenue:
+ $20
 \end_layout
 
 \begin_layout Description
-Blocks: E7
+Blocks:
+ E7
 \end_layout
 
 \begin_layout Description
-Closes: At the start of red phase
+Closes:
+ At the start of red phase
 \noun on
 .
 \end_layout
 
 \begin_layout Description
-Power: The owning share company may (once per game) place an additional
- yellow track tile for $20 paid to the bank as part of its normal track-build.
- The owning share company cannot upgrade a track tile in that Operating
- Round.
+Power:
+ The owning share company may (once per game) place an additional yellow track tile for $20 paid to the bank as part of its normal track-build.
+ The owning share company cannot upgrade a track tile in that Operating Round.
  
 \end_layout
 
 \begin_layout Description
-Use: The power may be used during the track-building step of a share company's
- operation.
+Use:
+ The power may be used during the track-building step of a share company's operation.
 \end_layout
 
 \begin_layout Description
-Note: When a company buys the 
+Note:
+ When a company buys the 
 \noun on
 Erie & Kalamazoo Railroad
 \noun default
- from a player, the company must immediately place a yellow track tile at
- E7.
+ from a player,
+ the company must immediately place a yellow track tile at E7.
  This is in addition to its normal operations.
 \end_layout
 
@@ -5906,27 +6116,33 @@ Face
 \begin_inset space ~
 \end_inset
 
-value: $160
+value:
+ $160
 \end_layout
 
 \begin_layout Description
-Revenue: $25
+Revenue:
+ $25
 \end_layout
 
 \begin_layout Description
-Blocks: Philadelphia/Trenton (H22)
+Blocks:
+ Philadelphia/Trenton (H22)
 \end_layout
 
 \begin_layout Description
-Closes: At the start of red phase.
+Closes:
+ At the start of red phase.
 \end_layout
 
 \begin_layout Description
-Use: None.
+Use:
+ None.
 \end_layout
 
 \begin_layout Description
-Note: Comes with a 10% certificate of the 
+Note:
+ Comes with a 10% certificate of the 
 \noun on
 Pennsylvania Railroad
 \noun default
@@ -5949,11 +6165,11 @@ name "par:Unsaleable-private-companies"
 \end_layout
 
 \begin_layout Itemize
-The 8 unsaleable private companies correspond to 8 matching share companies
- (see 
+The 8 unsaleable private companies correspond to 8 matching share companies (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Public-company-particulars"
+nolink "false"
 
 \end_inset
 
@@ -5996,7 +6212,8 @@ Missouri Pacific Railroad (MP)
 \begin_layout Enumerate
 
 \noun on
-New York, Chicago & St.
+New York,
+ Chicago & St.
  Louis Railroad (NKP)
 \end_layout
 
@@ -6009,7 +6226,8 @@ Norfolk & Western (NW)
 \begin_layout Enumerate
 
 \noun on
-Ontario, Simcoe & Huron (OS&H)
+Ontario,
+ Simcoe & Huron (OS&H)
 \end_layout
 
 \end_deeper
@@ -6023,35 +6241,39 @@ Face
 \begin_inset space ~
 \end_inset
 
-value: $250
+value:
+ $250
 \end_layout
 
 \begin_layout Description
-Revenue: $40
+Revenue:
+ $40
 \end_layout
 
 \begin_layout Description
-Blocks: None
+Blocks:
+ None
 \end_layout
 
 \begin_layout Description
-Closes: At the start of red phase or when the matching share company or
- a system including that share company as a constituent has acquired a train.
+Closes:
+ At the start of red phase or when the matching share company or a system including that share company as a constituent has acquired a train.
 \end_layout
 
 \begin_layout Description
-Power: None
+Power:
+ None
 \end_layout
 
 \begin_layout Description
-Use: None.
+Use:
+ None.
 \end_layout
 
 \begin_layout Description
-Note: When purchased during the private auction comes with the 20% director's
- certificate and a 10% share certificate of the matching share company.
- The buying player must immediately set the par price for the matching share
- company to any yellow par price
+Note:
+ When purchased during the private auction comes with the 20% director's certificate and a 10% share certificate of the matching share company.
+ The buying player must immediately set the par price for the matching share company to any yellow par price
 \noun on
 .
  
@@ -6061,11 +6283,11 @@ An unsaleable private company cannot be purchased by a share company.
 
 \end_deeper
 \begin_layout Itemize
-A subset of the unsaleable private companies are used in each game (see
- 
+A subset of the unsaleable private companies are used in each game (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Setup"
+nolink "false"
 
 \end_inset
 
@@ -6099,6 +6321,7 @@ There are sixteen public companies (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Public-Companies"
+nolink "false"
 
 \end_inset
 
@@ -6125,11 +6348,12 @@ Eight 10% certificates.
 
 \end_deeper
 \begin_layout Itemize
-3 or 4 station markers (varies by company, one of which is its home station
- (see 
+3 or 4 station markers (varies by company,
+ one of which is its home station (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Public-Companies"
+nolink "false"
 
 \end_inset
 
@@ -6155,10 +6379,12 @@ Public companies may:
 
 \begin_deeper
 \begin_layout Itemize
-Buy private companies (green phase or later, see 
+Buy private companies (green phase or later,
+ see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -6166,6 +6392,7 @@ reference "sec:Game-Phases"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Private-Companies"
+nolink "false"
 
 \end_inset
 
@@ -6177,6 +6404,7 @@ Place and upgrade track tiles (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Build-track"
+nolink "false"
 
 \end_inset
 
@@ -6184,6 +6412,7 @@ reference "subsec:Build-track"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Track-placement-&-upgrades"
+nolink "false"
 
 \end_inset
 
@@ -6195,6 +6424,7 @@ Place station markers (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Place-station-marker"
+nolink "false"
 
 \end_inset
 
@@ -6206,13 +6436,16 @@ Buy and run trains (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Run-train(s)"
+nolink "false"
 
 \end_inset
 
-, 
+,
+ 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buy-train(s)"
+nolink "false"
 
 \end_inset
 
@@ -6220,6 +6453,7 @@ reference "subsec:Buy-train(s)"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Trains-and-Running-Trains"
+nolink "false"
 
 \end_inset
 
@@ -6231,6 +6465,7 @@ Pay or withhold dividends (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Pay-or-withhold"
+nolink "false"
 
 \end_inset
 
@@ -6242,6 +6477,7 @@ Merge with another public company to form a system (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Merging-companies-into"
+nolink "false"
 
 \end_inset
 
@@ -6249,6 +6485,7 @@ reference "subsec:Merging-companies-into"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -6261,6 +6498,7 @@ Public companies once parred (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
@@ -6269,16 +6507,20 @@ reference "subsec:Starting-or-floating"
 
 \begin_deeper
 \begin_layout Itemize
-A par price, tracked on the par chart with a par price marker.
+A par price,
+ tracked on the par chart with a par price marker.
 \end_layout
 
 \begin_layout Itemize
-A stock price, tracked on the stock market with a stock price marker.
+A stock price,
+ tracked on the stock market with a stock price marker.
 \end_layout
 
 \end_deeper
 \begin_layout Standard
 \begin_inset Float table
+placement document
+alignment document
 wide false
 sideways false
 status open
@@ -6772,7 +7014,8 @@ Albany (E23)
 \begin_layout Plain Layout
 
 \noun on
-New York, Chicago & St.
+New York,
+ Chicago & St.
  Louis Railroad
 \end_layout
 
@@ -6817,7 +7060,8 @@ Cleveland (F10)
 \begin_layout Plain Layout
 
 \noun on
-New York, New Haven & Hartford
+New York,
+ New Haven & Hartford
 \end_layout
 
 \end_inset
@@ -6903,7 +7147,8 @@ Norfolk (K19)
 \begin_layout Plain Layout
 
 \noun on
-Ontario, Simcoe & Huron
+Ontario,
+ Simcoe & Huron
 \end_layout
 
 \end_inset
@@ -7079,10 +7324,9 @@ Boston & Maine
 \noun on
 New York New Haven & Hartford
 \noun default
- (NYH), or a system with either may place an additional yellow track tile
- for a cost of $40 paid to the bank from the company treasury in addition
- to any terrain costs, provided that it does not upgrade a track tile in
- the same Operating Round 
+ (NYH),
+ or a system with either may place an additional yellow track tile for a cost of $40 paid to the bank from the company treasury in addition to any terrain costs,
+ provided that it does not upgrade a track tile in the same Operating Round 
 \family roman
 \series medium
 \shape up
@@ -7098,6 +7342,7 @@ New York New Haven & Hartford
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Build-track"
+nolink "false"
 
 \end_inset
 
@@ -7128,10 +7373,10 @@ New York New Haven & Hartford
 \begin_layout Itemize
 The 
 \noun on
-Ontario, Simcoe & Huron
+Ontario,
+ Simcoe & Huron
 \noun default
- (OS&H) home station is in A14 and is connected to both the hexagons and
- all the track connections of that off-board location (A13 & A15).
+ (OS&H) home station is in A14 and is connected to both the hexagons and all the track connections of that off-board location (A13 & A15).
 \end_layout
 
 \begin_layout Itemize
@@ -7143,9 +7388,7 @@ Erie Railway
 \noun on
 ERIE
 \noun default
-) is not required to place its home station in a specific city circle in
- Buffalo/Dunkirk (E15) unless and until a track tile has been placed on
- Buffalo/Dunkirk (E15).
+) is not required to place its home station in a specific city circle in Buffalo/Dunkirk (E15) unless and until a track tile has been placed on Buffalo/Dunkirk (E15).
 \end_layout
 
 \begin_deeper
@@ -7158,9 +7401,8 @@ Erie Railway
 \noun on
 ERIE
 \noun default
-) has floated and a track tile had not previously been placed on Buffalo/Dunkirk
- (E15), it must immediately place its home station on one of the Buffalo/Dunkirk
- (E15) city circles when a track tile is placed there.
+) has floated and a track tile had not previously been placed on Buffalo/Dunkirk (E15),
+ it must immediately place its home station on one of the Buffalo/Dunkirk (E15) city circles when a track tile is placed there.
 \end_layout
 
 \end_deeper
@@ -7176,13 +7418,12 @@ name "subsec:Company-directors"
 \end_layout
 
 \begin_layout Itemize
-The player that holds the most shares of a share company (largest total
- percentage) is the director of the company, has the 20% director's share
- of the company and controls all of that company's operations (if it has
- floated (see 
+The player that holds the most shares of a share company (largest total percentage) is the director of the company,
+ has the 20% director's share of the company and controls all of that company's operations (if it has floated (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
+nolink "false"
 
 \end_inset
 
@@ -7190,26 +7431,24 @@ reference "subsec:Starting-or-floating"
 \end_layout
 
 \begin_layout Itemize
-The director's certificate can never be sold, only transferred to another
- player.
- Once a company has floated, there is always a player that owns the 20%
- director's certificate and is the director of the company.
+The director's certificate can never be sold,
+ only transferred to another player.
+ Once a company has floated,
+ there is always a player that owns the 20% director's certificate and is the director of the company.
 \end_layout
 
 \begin_layout Itemize
-If a player acquires shares such that they own a larger percentage of the
- share company than the current director, they become the new company director
- and exchange company certificates totaling 20% of the company for the 20%
- director's certificate of the company, taking control of the company charter
- and its assets.
+If a player acquires shares such that they own a larger percentage of the share company than the current director,
+ they become the new company director and exchange company certificates totaling 20% of the company for the 20% director's certificate of the company,
+ taking control of the company charter and its assets.
 \end_layout
 
 \begin_layout Itemize
-In order to transfer director control of a company via share sales or share
- donation (see 
+In order to transfer director control of a company via share sales or share donation (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+nolink "false"
 
 \end_inset
 
@@ -7217,6 +7456,7 @@ reference "subsec:Selling-shares"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Merger-process:"
+nolink "false"
 
 \end_inset
 
@@ -7225,27 +7465,22 @@ reference "subsec:Merger-process:"
 
 \begin_deeper
 \begin_layout Itemize
-Another player must own at least 20% of the company in order for the exchange
- to take place.
+Another player must own at least 20% of the company in order for the exchange to take place.
 \end_layout
 
 \begin_layout Itemize
-The director's certificate must be exchanged for certificates of the player
- with the most shares of the company after the sale or donation, assigning
- control of the public company and its charter and assets to that player.
+The director's certificate must be exchanged for certificates of the player with the most shares of the company after the sale or donation,
+ assigning control of the public company and its charter and assets to that player.
 \end_layout
 
 \begin_layout Itemize
-The previous director must sell or donate sufficient shares of the public
- company such that they own fewer shares of the public company than the
- new director after the sale.
+The previous director must sell or donate sufficient shares of the public company such that they own fewer shares of the public company than the new director after the sale.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-In the case of a tie among other players for the most shares after the sale
- or donation, the next tied player in player number card order from the
- current director becomes the new director.
+In the case of a tie among other players for the most shares after the sale or donation,
+ the next tied player in player number card order from the current director becomes the new director.
 \end_layout
 
 \end_deeper
@@ -7262,11 +7497,11 @@ name "subsec:Systems"
 \end_layout
 
 \begin_layout Itemize
-Pairs of public companies can merge during Stock Rounds into systems (see
- 
+Pairs of public companies can merge during Stock Rounds into systems (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Merging-companies-into"
+nolink "false"
 
 \end_inset
 
@@ -7284,8 +7519,8 @@ All the assets of the component public companies.
 \end_layout
 
 \begin_layout Itemize
-Two public company charters placed partially atop one another, each charter
- representing a 
+Two public company charters placed partially atop one another,
+ each charter representing a 
 \begin_inset Quotes eld
 \end_inset
 
@@ -7302,6 +7537,7 @@ Trains are allocated to and placed in a specific shell (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Train-Limit"
+nolink "false"
 
 \end_inset
 
@@ -7318,13 +7554,16 @@ Two home stations (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Operating-round-actions"
+nolink "false"
 
 \end_inset
 
-), one from each of the constituent public companies (see 
+),
+ one from each of the constituent public companies (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Public-Companies"
+nolink "false"
 
 \end_inset
 
@@ -7332,16 +7571,15 @@ reference "tab:Public-Companies"
 \end_layout
 
 \begin_layout Itemize
-A 10% share in its treasury placed there during the formation of the system
- (see 
+A 10% share in its treasury placed there during the formation of the system (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Merging-companies-into"
+nolink "false"
 
 \end_inset
 
-) that pays dividends to the system's treasury and cannot be bought or sold
- or otherwise removed from the treasury.
+) that pays dividends to the system's treasury and cannot be bought or sold or otherwise removed from the treasury.
 \end_layout
 
 \end_deeper
@@ -7351,10 +7589,12 @@ Systems are otherwise subject to the same rules as un-merged public companies.
 
 \begin_deeper
 \begin_layout Description
-Exception: Systems can't merge again (see 
+Exception:
+ Systems can't merge again (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Merging-companies-into"
+nolink "false"
 
 \end_inset
 
@@ -7362,11 +7602,12 @@ reference "subsec:Merging-companies-into"
 \end_layout
 
 \begin_layout Description
-Exception: Systems can place more track tiles than un-merged public companies
- in Operating Rounds (see 
+Exception:
+ Systems can place more track tiles than un-merged public companies in Operating Rounds (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Build-track"
+nolink "false"
 
 \end_inset
 
@@ -7374,18 +7615,21 @@ reference "subsec:Build-track"
 \end_layout
 
 \begin_layout Description
-Exception: Systems can emergency buy trains differently than un-merged public
- companies (see 
+Exception:
+ Systems can emergency buy trains differently than un-merged public companies (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Train-purchasing"
+nolink "false"
 
 \end_inset
 
-, 
+,
+ 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Train-Limit"
+nolink "false"
 
 \end_inset
 
@@ -7393,6 +7637,7 @@ reference "subsec:Train-Limit"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -7423,7 +7668,8 @@ name "subsec:Track-Tile-Overview"
 \end_layout
 
 \begin_layout Itemize
-There are yellow, green and brown track tiles.
+There are yellow,
+ green and brown track tiles.
 \end_layout
 
 \begin_layout Itemize
@@ -7435,8 +7681,7 @@ At the beginning of the game only yellow track tiles are available.
 \end_layout
 
 \begin_layout Itemize
-Yellow track tiles are placed directly on rural and city hexagons of the
- map.
+Yellow track tiles are placed directly on rural and city hexagons of the map.
 \end_layout
 
 \begin_layout Itemize
@@ -7463,15 +7708,15 @@ name "subsec:Track-types"
 \end_layout
 
 \begin_layout Itemize
-Outside of colour, there are three types of track tiles:
+Outside of colour,
+ there are three types of track tiles:
 \end_layout
 
 \begin_deeper
 \begin_layout Description
-City Have one or more white circles for station markers and a revenue value
- (number in a small white circle).
- Only city track tiles can be used on city map hexagons, and they cannot
- be used on any other map hexagons.
+City Have one or more white circles for station markers and a revenue value (number in a small white circle).
+ Only city track tiles can be used on city map hexagons,
+ and they cannot be used on any other map hexagons.
  
 \end_layout
 
@@ -7481,7 +7726,8 @@ Baltimore
 \begin_inset space ~
 \end_inset
 
-City: Are marked with 
+City:
+ Are marked with 
 \begin_inset Quotes eld
 \end_inset
 
@@ -7500,7 +7746,8 @@ Boston
 \begin_inset space ~
 \end_inset
 
-City: Are marked with 
+City:
+ Are marked with 
 \begin_inset Quotes eld
 \end_inset
 
@@ -7509,8 +7756,8 @@ Boston
 \end_inset
 
  and have a higher revenue.
- Only Boston city track tiles can be used on the Boston (E28) hexagon, and
- they cannot be used on any other map hexagons.
+ Only Boston city track tiles can be used on the Boston (E28) hexagon,
+ and they cannot be used on any other map hexagons.
  
 \end_layout
 
@@ -7519,7 +7766,8 @@ OO
 \begin_inset space ~
 \end_inset
 
-City: Have two distinct cities on the same tile and are marked 
+City:
+ Have two distinct cities on the same tile and are marked 
 \begin_inset Quotes eld
 \end_inset
 
@@ -7536,7 +7784,8 @@ OO
 \begin_inset Quotes erd
 \end_inset
 
-, and they cannot be used on any other map hexagons.
+,
+ and they cannot be used on any other map hexagons.
  
 \end_layout
 
@@ -7545,7 +7794,8 @@ NY
 \begin_inset space ~
 \end_inset
 
-City: Are marked with 
+City:
+ Are marked with 
 \begin_inset Quotes eld
 \end_inset
 
@@ -7560,10 +7810,11 @@ NY
 
 \end_deeper
 \begin_layout Description
-Town: Have a small cross-bar marking the town with a line of track passing
- through it, and a revenue value (number in a small white circle).
- Only town track tiles may be placed on town map hexagons, and they cannot
- be used on any other map hexagons.
+Town:
+ Have a small cross-bar marking the town with a line of track passing through it,
+ and a revenue value (number in a small white circle).
+ Only town track tiles may be placed on town map hexagons,
+ and they cannot be used on any other map hexagons.
  
 \end_layout
 
@@ -7573,21 +7824,23 @@ Double
 \begin_inset space ~
 \end_inset
 
-town: Have two distinct track lines, each of which has a small cross-bar
- marking the separate towns.
- Only double town track tiles may be placed on such map hexagons, and they
- cannot be used on any other map hexagons.
+town:
+ Have two distinct track lines,
+ each of which has a small cross-bar marking the separate towns.
+ Only double town track tiles may be placed on such map hexagons,
+ and they cannot be used on any other map hexagons.
  
 \end_layout
 
 \begin_layout Description
-Tunnel: Only a yellow #4 town track tile may be placed in the Virginia Coalfield
-s Tunnel (K13).
- Once a track tile is placed on the Virginia Coalfields Tunnel (K13), it
- is treated as a town (see 
+Tunnel:
+ Only a yellow #4 town track tile may be placed in the Virginia Coalfields Tunnel (K13).
+ Once a track tile is placed on the Virginia Coalfields Tunnel (K13),
+ it is treated as a town (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Virginia-Coalfields-Tunnel"
+nolink "false"
 
 \end_inset
 
@@ -7596,10 +7849,10 @@ reference "par:Virginia-Coalfields-Tunnel"
 
 \end_deeper
 \begin_layout Description
-Plain Have one to four lines of track without towns or cities, that directly
- connect pairs of edges of the hexagon.
- Plain track tiles can be used on rural map hexagons, and they cannot be
- used on any other map hexagons.
+Plain Have one to four lines of track without towns or cities,
+ that directly connect pairs of edges of the hexagon.
+ Plain track tiles can be used on rural map hexagons,
+ and they cannot be used on any other map hexagons.
 \end_layout
 
 \end_deeper
@@ -7631,6 +7884,7 @@ Only yellow track tiles are available at the beginning of the game.
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -7638,6 +7892,7 @@ reference "tab:Game-Phases"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Upgrading-track"
+nolink "false"
 
 \end_inset
 
@@ -7645,12 +7900,13 @@ reference "subsec:Upgrading-track"
 \end_layout
 
 \begin_layout Itemize
-Track tiles can be placed on the towns, cities and rural hexagons of the
- map and cannot be placed on red off-board hexagons, or gray pre-built hexagons
- (see 
+Track tiles can be placed on the towns,
+ cities and rural hexagons of the map and cannot be placed on red off-board hexagons,
+ or gray pre-built hexagons (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Map-Explanation"
+nolink "false"
 
 \end_inset
 
@@ -7658,20 +7914,16 @@ reference "sec:Map-Explanation"
 \end_layout
 
 \begin_layout Itemize
-After placing or upgrading a track tile the placing share company must be
- able to trace a continuous line of track from one of its station markers
- to a line of track on the placed track tile without:
+After placing or upgrading a track tile the placing share company must be able to trace a continuous line of track from one of its station markers to a line of track on the placed track tile without:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Passing through a city with all of station-marker spaces filled with other
- companies' station or blocking station markers.
+Passing through a city with all of station-marker spaces filled with other companies' station or blocking station markers.
 \end_layout
 
 \begin_layout Itemize
-Passing through the Virginia Coalfields (K11) if the public company doesn't
- already own a coal token.
+Passing through the Virginia Coalfields (K11) if the public company doesn't already own a coal token.
 \end_layout
 
 \begin_layout Itemize
@@ -7686,8 +7938,8 @@ Track tiles must not be placed such that a line of track:
 \begin_deeper
 \begin_layout Itemize
 Already present is not preserved by the new track tile.
- (Only the connectivity is important, not the exact shape of the line of
- track)
+ (Only the connectivity is important,
+ not the exact shape of the line of track)
 \end_layout
 
 \begin_layout Itemize
@@ -7695,13 +7947,11 @@ Runs off the edge of the map (no further hexagons).
 \end_layout
 
 \begin_layout Itemize
-Runs to the edge of a gray pre-built hexagon that doesn't have pre-printed
- track running to it.
+Runs to the edge of a gray pre-built hexagon that doesn't have pre-printed track running to it.
 \end_layout
 
 \begin_layout Itemize
-Runs to the edge of a red off-board hexagon that doesn't have a black triangle/a
-rrow to indicate a continuation for the track.
+Runs to the edge of a red off-board hexagon that doesn't have a black triangle/arrow to indicate a continuation for the track.
 \end_layout
 
 \begin_layout Itemize
@@ -7709,6 +7959,7 @@ Runs into a blue barrier between hexagons (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Map-Explanation"
+nolink "false"
 
 \end_inset
 
@@ -7717,12 +7968,11 @@ reference "sec:Map-Explanation"
 
 \end_deeper
 \begin_layout Itemize
-A company placing a track tile on a river ($80) or mountain ($120) hexagon
- that has not previously contained a track tile must pay the terrain cost
- from its treasury to the bank before placing the tile (see 
+A company placing a track tile on a river ($80) or mountain ($120) hexagon that has not previously contained a track tile must pay the terrain cost from its treasury to the bank before placing the tile (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Map-Explanation"
+nolink "false"
 
 \end_inset
 
@@ -7731,8 +7981,8 @@ reference "sec:Map-Explanation"
 
 \begin_deeper
 \begin_layout Itemize
-Once a track tile of a given type is placed in a hexagon, terrain costs
- for the hexagon are not paid again in future tile upgrades.
+Once a track tile of a given type is placed in a hexagon,
+ terrain costs for the hexagon are not paid again in future tile upgrades.
 \end_layout
 
 \end_deeper
@@ -7752,6 +8002,7 @@ A share company that does not own a coal marker (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Coal-Markers"
+nolink "false"
 
 \end_inset
 
@@ -7760,12 +8011,11 @@ reference "sec:Coal-Markers"
 
 \begin_deeper
 \begin_layout Itemize
-Place a track tile or station marker that cannot trace a route to one of
- the company's station markers without passing through the Virginia Coalfields
- (see 
+Place a track tile or station marker that cannot trace a route to one of the company's station markers without passing through the Virginia Coalfields (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Place-station-marker"
+nolink "false"
 
 \end_inset
 
@@ -7773,11 +8023,11 @@ reference "subsec:Place-station-marker"
 \end_layout
 
 \begin_layout Itemize
-Have one of its train routes end at or pass through the Virginia Coalfields
- (K11) (see 
+Have one of its train routes end at or pass through the Virginia Coalfields (K11) (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:General-Route-definition"
+nolink "false"
 
 \end_inset
 
@@ -7797,8 +8047,7 @@ name "par:Virginia-Coalfields-Tunnel"
 \end_layout
 
 \begin_layout Itemize
-Only a #4 yellow town tile may be placed on the Virginia Coalfields Tunnel
- (K13).
+Only a #4 yellow town tile may be placed on the Virginia Coalfields Tunnel (K13).
 \end_layout
 
 \begin_deeper
@@ -7811,11 +8060,11 @@ There is a terrain cost of $120 (mountain).
 \end_layout
 
 \begin_layout Itemize
-The building company is automatically awarded the coal token placed there
- during setup (see 
+The building company is automatically awarded the coal token placed there during setup (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Setup"
+nolink "false"
 
 \end_inset
 
@@ -7823,6 +8072,7 @@ reference "sec:Game-Setup"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Coal-Markers"
+nolink "false"
 
 \end_inset
 
@@ -7831,18 +8081,18 @@ reference "sec:Coal-Markers"
 
 \begin_deeper
 \begin_layout Itemize
-If the company already has a coal token it must return one of them to the
- supply on the Virginia Coalfields (K11).
+If the company already has a coal token it must return one of them to the supply on the Virginia Coalfields (K11).
 \end_layout
 
 \end_deeper
 \end_deeper
 \begin_layout Itemize
-Once a track tile is placed on the Virginia Coalfields Tunnel (K13), it
- is treated as a town (see 
+Once a track tile is placed on the Virginia Coalfields Tunnel (K13),
+ it is treated as a town (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:General-Route-definition"
+nolink "false"
 
 \end_inset
 
@@ -7861,16 +8111,17 @@ name "subsec:Upgrading-track"
 \end_layout
 
 \begin_layout Itemize
-Starting in green phase: 
+Starting in green phase:
+ 
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Share companies may upgrade yellow track tiles and yellow map hexagons to
- green track tiles (see 
+Share companies may upgrade yellow track tiles and yellow map hexagons to green track tiles (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -7884,11 +8135,11 @@ Starting in brown phase:
 
 \begin_deeper
 \begin_layout Itemize
-Share companies may also upgrade green track tiles to brown track tiles
- (see 
+Share companies may also upgrade green track tiles to brown track tiles (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -7914,8 +8165,7 @@ Connections of city circles to hexagon edges by lines of track must be preserved
 \end_layout
 
 \begin_layout Itemize
-A share company cannot upgrade a track tile it has previously upgraded or
- placed in that same Operating Round.
+A share company cannot upgrade a track tile it has previously upgraded or placed in that same Operating Round.
 \end_layout
 
 \end_deeper
@@ -7924,11 +8174,12 @@ The upgraded track tile is returned to the supply for future use.
 \end_layout
 
 \begin_layout Itemize
-Once track tile on a river or hill hexagon is upgraded, the terrain cost
- is not paid again (see 
+Once track tile on a river or hill hexagon is upgraded,
+ the terrain cost is not paid again (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Map-Explanation"
+nolink "false"
 
 \end_inset
 
@@ -7936,8 +8187,7 @@ reference "sec:Map-Explanation"
 \end_layout
 
 \begin_layout Itemize
-Station markers are moved to their corresponding locations on the new tile
- when upgrading a track tile or hexagon.
+Station markers are moved to their corresponding locations on the new tile when upgrading a track tile or hexagon.
 \end_layout
 
 \begin_layout Section
@@ -7963,11 +8213,11 @@ name "subsec:Trains-Overview"
 \end_layout
 
 \begin_layout Itemize
-Public companies and systems run and buy trains during Operating Rounds
- (see 
+Public companies and systems run and buy trains during Operating Rounds (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Run-train(s)"
+nolink "false"
 
 \end_inset
 
@@ -7975,6 +8225,7 @@ reference "subsec:Run-train(s)"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buy-train(s)"
+nolink "false"
 
 \end_inset
 
@@ -7994,6 +8245,7 @@ routes
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Run-train(s)"
+nolink "false"
 
 \end_inset
 
@@ -8001,11 +8253,11 @@ reference "subsec:Run-train(s)"
 \end_layout
 
 \begin_layout Itemize
-Different types of trains have different restrictions for their routes (see
- 
+Different types of trains have different restrictions for their routes (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Route-definitions-by-train-type"
+nolink "false"
 
 \end_inset
 
@@ -8013,11 +8265,11 @@ reference "subsec:Route-definitions-by-train-type"
 \end_layout
 
 \begin_layout Itemize
-The number of trains a share company can own is controlled by the train
- limit (see 
+The number of trains a share company can own is controlled by the train limit (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Train-Limit"
+nolink "false"
 
 \end_inset
 
@@ -8025,12 +8277,11 @@ reference "subsec:Train-Limit"
 \end_layout
 
 \begin_layout Itemize
-Share companies with a route from one of their station markers to another
- revenue center must own at least one train at the end of their turn in
- an Operating Round (see 
+Share companies with a route from one of their station markers to another revenue center must own at least one train at the end of their turn in an Operating Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:General-Route-definition"
+nolink "false"
 
 \end_inset
 
@@ -8038,6 +8289,7 @@ reference "subsec:General-Route-definition"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Emergency-train-buying"
+nolink "false"
 
 \end_inset
 
@@ -8045,20 +8297,26 @@ reference "subsec:Emergency-train-buying"
 \end_layout
 
 \begin_layout Itemize
-Trains are available from the supply in colour order: 
+Trains are available from the supply in colour order:
+ 
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-First yellow, then green, blue, brown, red, gray and finally purple.
+First yellow,
+ then green,
+ blue,
+ brown,
+ red,
+ gray and finally purple.
 \end_layout
 
 \begin_layout Itemize
-All the trains of a given colour must be bought from the supply before the
- trains of the next colour are available (see 
+All the trains of a given colour must be bought from the supply before the trains of the next colour are available (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buy-train(s)"
+nolink "false"
 
 \end_inset
 
@@ -8066,6 +8324,7 @@ reference "subsec:Buy-train(s)"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -8074,16 +8333,15 @@ reference "tab:Game-Phases"
 
 \end_deeper
 \begin_layout Itemize
-Trains are purchased one at a time with any phase changes occurring before
- the company purchases any more trains in that Operating Round.
+Trains are purchased one at a time with any phase changes occurring before the company purchases any more trains in that Operating Round.
 \end_layout
 
 \begin_layout Itemize
-The purchase of trains of new types causes phase changes and may change
- the train limit (see 
+The purchase of trains of new types causes phase changes and may change the train limit (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -8091,6 +8349,7 @@ reference "tab:Game-Phases"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Train-Limit"
+nolink "false"
 
 \end_inset
 
@@ -8114,11 +8373,13 @@ A route is a single continuous line of track that:
 
 \begin_deeper
 \begin_layout Itemize
-Contains at least two revenue centers (town, city, coalfield or off-board
- location) (see 
+Contains at least two revenue centers (town,
+ city,
+ coalfield or off-board location) (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Map-Explanation"
+nolink "false"
 
 \end_inset
 
@@ -8127,12 +8388,13 @@ reference "sec:Map-Explanation"
 \end_layout
 
 \begin_layout Itemize
-Can begin or end at a town, city, coalfield or off-board.
+Can begin or end at a town,
+ city,
+ coalfield or off-board.
 \end_layout
 
 \begin_layout Itemize
-Must include a city containing one of the owning share company's station
- makers.
+Must include a city containing one of the owning share company's station makers.
 \end_layout
 
 \begin_layout Itemize
@@ -8144,6 +8406,7 @@ Can include separate revenue centers on the same hexagon (see
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Track-types"
+nolink "false"
 
 \end_inset
 
@@ -8156,9 +8419,12 @@ Can use multiple entirely separate lines of track on the same tile.
 
 \begin_deeper
 \begin_layout Description
-Note: Plain track tiles such as #16, #19, #20 etc and parts of #43, #44,
- #45 & #46 etc represent railway bridges and thus lines of track that do
- not intersect.
+Note:
+ Plain track tiles such as #16,
+ #19,
+ #20 etc and parts of #43,
+ #44,
+ #45 & #46 etc represent railway bridges and thus lines of track that do not intersect.
 \end_layout
 
 \end_deeper
@@ -8168,7 +8434,8 @@ Can enter a city from one direction and exit in any other connected direction.
 
 \end_deeper
 \begin_layout Itemize
-Additionally, a route cannot:
+Additionally,
+ a route cannot:
 \end_layout
 
 \begin_deeper
@@ -8177,13 +8444,11 @@ Cross the same hexagon-edge more than once.
 \end_layout
 
 \begin_layout Itemize
-Use the same piece of track on a track tile more than once (no matter how
- small the track section may be).
+Use the same piece of track on a track tile more than once (no matter how small the track section may be).
 \end_layout
 
 \begin_layout Itemize
-Pass through a city that doesn't have an open station marker location and
- doesn't contain owning the share company's station marker.
+Pass through a city that doesn't have an open station marker location and doesn't contain owning the share company's station marker.
 \end_layout
 
 \begin_layout Itemize
@@ -8192,33 +8457,29 @@ Run to or through the same revenue center more than once.
 
 \begin_deeper
 \begin_layout Description
-Note: The Canada off-board is a single revenue center comprised of two hexagons
- (A13 & A15).
+Note:
+ The Canada off-board is a single revenue center comprised of two hexagons (A13 & A15).
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-Run to or though the Virginia Coalfields (K11) if the company doesn't own
- a coal token.
+Run to or though the Virginia Coalfields (K11) if the company doesn't own a coal token.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-The routes of multiple trains run by the same share company during an Operating
- Round cannot share or re-use any line of track.
+The routes of multiple trains run by the same share company during an Operating Round cannot share or re-use any line of track.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-The routes can meet or cross provided that they use entirely separate sections
- of track.
+The routes can meet or cross provided that they use entirely separate sections of track.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
 Off-board triangle connections are termini.
- Routes may not run to an off-board location via one black triangle and
- proceed back onto the board via another.
+ Routes may not run to an off-board location via one black triangle and proceed back onto the board via another.
 \end_layout
 
 \begin_layout Subsection
@@ -8253,11 +8514,14 @@ N
 \emph on
 N
 \emph default
- is 2, 3, 5 or 6) cannot contain more than a total of 
+ is 2,
+ 3,
+ 5 or 6) cannot contain more than a total of 
 \emph on
 N
 \emph default
- revenue centers, where 
+ revenue centers,
+ where 
 \emph on
 N
 \emph default
@@ -8266,7 +8530,8 @@ N
 
 \begin_deeper
 \begin_layout Description
-Revenue: The sum of all the revenue centers on the route.
+Revenue:
+ The sum of all the revenue centers on the route.
 \end_layout
 
 \end_deeper
@@ -8277,13 +8542,15 @@ Revenue: The sum of all the revenue centers on the route.
 \begin_layout Itemize
 The route for a 3+D train cannot contain more than a total of 3 cities,
  coalfield or off-board locations.
- There may be any number of towns on the route; before, between and after
- any other revenue centers on the route.
+ There may be any number of towns on the route;
+ before,
+ between and after any other revenue centers on the route.
 \end_layout
 
 \begin_deeper
 \begin_layout Description
-Revenue: Double the sum of all the revenue centers on the route.
+Revenue:
+ Double the sum of all the revenue centers on the route.
 \end_layout
 
 \end_deeper
@@ -8294,14 +8561,15 @@ Revenue: Double the sum of all the revenue centers on the route.
 \begin_layout Itemize
 The route for an 8E train cannot contain more than a total of 8 cities,
  coalfield or off-board locations.
- There may be any number of towns before, between and after any other revenue
- centers on the route:
+ There may be any number of towns before,
+ between and after any other revenue centers on the route:
 \end_layout
 
 \begin_deeper
 \begin_layout Description
-Revenue: The sum of all the cities, coalfield or off-boards on the route
- (but not the towns).
+Revenue:
+ The sum of all the cities,
+ coalfield or off-boards on the route (but not the towns).
 \end_layout
 
 \end_deeper
@@ -8314,13 +8582,13 @@ trains
 \end_layout
 
 \begin_layout Itemize
-The route for a Diesel train may contain an unlimited number of revenue
- centers.
+The route for a Diesel train may contain an unlimited number of revenue centers.
 \end_layout
 
 \begin_deeper
 \begin_layout Description
-Revenue: The sum of all the revenue centers on the route.
+Revenue:
+ The sum of all the revenue centers on the route.
 \end_layout
 
 \end_deeper
@@ -8336,11 +8604,11 @@ name "subsec:Train-Limit"
 \end_layout
 
 \begin_layout Itemize
-The number of trains a share company or system shell can own is limited
- by the game phase (see 
+The number of trains a share company or system shell can own is limited by the game phase (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Train-purchasing"
+nolink "false"
 
 \end_inset
 
@@ -8348,6 +8616,7 @@ reference "par:Train-purchasing"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
+nolink "false"
 
 \end_inset
 
@@ -8355,6 +8624,7 @@ reference "sec:Game-Phases"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Systems"
+nolink "false"
 
 \end_inset
 
@@ -8372,21 +8642,16 @@ Each shell of a system can own trains up to the current train limit.
 
 \end_deeper
 \begin_layout Itemize
-A public company or system shell that has not reached its train limit may
- buy trains that would cause it to exceed the train limit after the game
- phase change caused by the purchase takes effect.
+A public company or system shell that has not reached its train limit may buy trains that would cause it to exceed the train limit after the game phase change caused by the purchase takes effect.
 \end_layout
 
 \begin_layout Itemize
-Train limits are checked and enforced on all public companies and system
- shells as trains are bought.
+Train limits are checked and enforced on all public companies and system shells as trains are bought.
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-A public company or system shell with more trains than the current train
- limit must discard its trains from the game until it is within the current
- train limit.
+A public company or system shell with more trains than the current train limit must discard its trains from the game until it is within the current train limit.
 \end_layout
 
 \end_deeper
@@ -8418,12 +8683,13 @@ Share companies can acquire a coal marker either by:
 
 \begin_deeper
 \begin_layout Itemize
-Having a track connection from one of their station markers to the Virginia
- Coalfields (K11), paying $120 from their treasury to the bank, and taking
- one of the coal markers placed there (see 
+Having a track connection from one of their station markers to the Virginia Coalfields (K11),
+ paying $120 from their treasury to the bank,
+ and taking one of the coal markers placed there (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Setup"
+nolink "false"
 
 \end_inset
 
@@ -8431,6 +8697,7 @@ reference "sec:Game-Setup"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Virginia-Coalfields"
+nolink "false"
 
 \end_inset
 
@@ -8442,11 +8709,13 @@ Or:
 \end_layout
 
 \begin_layout Itemize
-Placing a track tile on the Virginia Coalfields Tunnel (K13), paying the
- terrain cost, and taking the marker placed there (see 
+Placing a track tile on the Virginia Coalfields Tunnel (K13),
+ paying the terrain cost,
+ and taking the marker placed there (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Setup"
+nolink "false"
 
 \end_inset
 
@@ -8454,6 +8723,7 @@ reference "sec:Game-Setup"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Track-placement-&-upgrades"
+nolink "false"
 
 \end_inset
 
@@ -8461,6 +8731,7 @@ reference "subsec:Track-placement-&-upgrades"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Virginia-Coalfields-Tunnel"
+nolink "false"
 
 \end_inset
 
@@ -8478,13 +8749,12 @@ A share company may not own or buy more than one coal marker.
 
 \begin_deeper
 \begin_layout Itemize
-If a share company that already owns a coal marker places a track tile on
- the Virginia Coalfields Tunnel (K13), the coal marker on the Virginia Coalfield
-s Tunnel (K13) is moved to the supply on the Virginia Coalfields (K11) (see
- 
+If a share company that already owns a coal marker places a track tile on the Virginia Coalfields Tunnel (K13),
+ the coal marker on the Virginia Coalfields Tunnel (K13) is moved to the supply on the Virginia Coalfields (K11) (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Virginia-Coalfields"
+nolink "false"
 
 \end_inset
 
@@ -8492,6 +8762,7 @@ reference "par:Virginia-Coalfields"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Virginia-Coalfields-Tunnel"
+nolink "false"
 
 \end_inset
 
@@ -8505,12 +8776,11 @@ A share company that does not own a coal marker cannot:
 
 \begin_deeper
 \begin_layout Itemize
-Place a track tile or station marker that cannot trace a route to one of
- the company's station markers without passing through the Virginia Coalfields
- (see 
+Place a track tile or station marker that cannot trace a route to one of the company's station markers without passing through the Virginia Coalfields (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Track-placement-&-upgrades"
+nolink "false"
 
 \end_inset
 
@@ -8518,6 +8788,7 @@ reference "subsec:Track-placement-&-upgrades"
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Place-station-marker"
+nolink "false"
 
 \end_inset
 
@@ -8525,11 +8796,11 @@ reference "subsec:Place-station-marker"
 \end_layout
 
 \begin_layout Itemize
-Have one of its train routes end at or pass through the Virginia Coalfields
- (K11) (see 
+Have one of its train routes end at or pass through the Virginia Coalfields (K11) (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:General-Route-definition"
+nolink "false"
 
 \end_inset
 
@@ -8617,7 +8888,8 @@ Private companies may be bought by public companies.
 \end_layout
 
 \begin_layout Itemize
-Blue, green and yellow pars are available.
+Blue,
+ green and yellow pars are available.
 \end_layout
 
 \begin_layout Itemize
@@ -8649,11 +8921,14 @@ Private companies may be bought by public companies.
 \end_layout
 
 \begin_layout Itemize
-Brown, blue, green and yellow pars are available.
+Brown,
+ blue,
+ green and yellow pars are available.
 \end_layout
 
 \begin_layout Itemize
-Brown, green and yellow track tiles are available.
+Brown,
+ green and yellow track tiles are available.
 \end_layout
 
 \begin_layout Itemize
@@ -8681,11 +8956,14 @@ All private companies close.
 \end_layout
 
 \begin_layout Itemize
-Brown, blue, green and yellow pars are available.
+Brown,
+ blue,
+ green and yellow pars are available.
 \end_layout
 
 \begin_layout Itemize
-Brown, green and yellow track tiles are available.
+Brown,
+ green and yellow track tiles are available.
 \end_layout
 
 \begin_layout Itemize
@@ -8713,11 +8991,14 @@ Gray phase starts with the purchase of the first gray train.
 \end_layout
 
 \begin_layout Itemize
-Brown, blue, green and yellow pars are available.
+Brown,
+ blue,
+ green and yellow pars are available.
 \end_layout
 
 \begin_layout Itemize
-Brown, green and yellow track tiles are available.
+Brown,
+ green and yellow track tiles are available.
 \end_layout
 
 \begin_layout Itemize
@@ -8749,12 +9030,12 @@ Director's certificates cannot be bought from the IPO.
 \end_layout
 
 \begin_layout Itemize
-Blocking station markers are placed in the home stations of all un-parred
- companies at the start of the first Stock Round in purple phase.
+Blocking station markers are placed in the home stations of all un-parred companies at the start of the first Stock Round in purple phase.
 \end_layout
 
 \begin_layout Itemize
-Brown, green and yellow track tiles are available.
+Brown,
+ green and yellow track tiles are available.
 \end_layout
 
 \begin_layout Itemize
